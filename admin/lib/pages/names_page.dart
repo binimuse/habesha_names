@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
 import '../core/theme.dart';
+import '../core/vocab.dart';
 import '../data/admin_name.dart';
 import '../data/admin_repository.dart';
 import '../main.dart';
@@ -28,7 +29,47 @@ class NamesController extends GetxController {
   final RxnString error = RxnString();
   final RxString query = ''.obs;
   final Rx<StatusFilter> status = StatusFilter.active.obs;
-  final RxnString gender = RxnString();
+  final Rxn<String> gender = Rxn<String>();
+
+  // Extra filters (null = any).
+  final Rxn<String> faith = Rxn<String>();
+  final Rxn<String> language = Rxn<String>();
+  final Rxn<String> theme = Rxn<String>();
+  final Rxn<bool> modern = Rxn<bool>();
+  final Rxn<bool> verified = Rxn<bool>();
+  final Rxn<bool> hasAudio = Rxn<bool>();
+
+  bool get hasExtraFilters =>
+      gender.value != null ||
+      faith.value != null ||
+      language.value != null ||
+      theme.value != null ||
+      modern.value != null ||
+      verified.value != null ||
+      hasAudio.value != null;
+
+  void clearFilters() {
+    gender.value = null;
+    faith.value = null;
+    language.value = null;
+    theme.value = null;
+    modern.value = null;
+    verified.value = null;
+    hasAudio.value = null;
+  }
+
+  /// Names matching the status filter (what "Showing N of M" counts from).
+  int get statusCount => all.where((e) => _matchesStatus(e.status)).length;
+
+  bool _matchesExtras(AdminName n) =>
+      (gender.value == null || n.gender == gender.value) &&
+      (faith.value == null || n.faiths.contains(faith.value)) &&
+      (language.value == null || n.languages.contains(language.value)) &&
+      (theme.value == null || n.themes.contains(theme.value)) &&
+      (modern.value == null || n.modern == modern.value) &&
+      (verified.value == null || n.verified == verified.value) &&
+      (hasAudio.value == null ||
+          (n.audioUrl?.isNotEmpty ?? false) == hasAudio.value);
 
   int count(NameStatus s) => all.where((e) => e.status == s).length;
 
@@ -46,7 +87,7 @@ class NamesController extends GetxController {
     return [
       for (final NameEntry e in all)
         if (_matchesStatus(e.status) &&
-            (gender.value == null || e.current.gender == gender.value) &&
+            _matchesExtras(e.current) &&
             (q.isEmpty ||
                 e.current.nameLatin.toLowerCase().contains(q) ||
                 e.current.nameGeez.contains(q) ||
@@ -276,77 +317,195 @@ class _Filters extends GetView<NamesController> {
 
   @override
   Widget build(BuildContext context) {
+    final NamesController c = controller;
     return Padding(
-      padding: const EdgeInsets.all(16),
-      child: Wrap(
-        spacing: 12,
-        runSpacing: 12,
-        crossAxisAlignment: WrapCrossAlignment.center,
+      padding: const EdgeInsets.fromLTRB(16, 16, 16, 8),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          SizedBox(
-            width: 320,
-            child: TextField(
-              onChanged: controller.query.call,
-              decoration: const InputDecoration(
-                prefixIcon: Icon(Icons.search),
-                hintText: 'Search Latin, Ge\'ez, id or meaning',
+          Wrap(
+            spacing: 12,
+            runSpacing: 12,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            children: [
+              SizedBox(
+                width: 320,
+                child: TextField(
+                  onChanged: c.query.call,
+                  decoration: const InputDecoration(
+                    prefixIcon: Icon(Icons.search),
+                    hintText: 'Search Latin, Ge\'ez, id or meaning',
+                  ),
+                ),
               ),
-            ),
-          ),
-          SizedBox(
-            width: 240,
-            child: Obx(
-              () => DropdownButton<StatusFilter>(
-                isExpanded: true,
-                value: controller.status.value,
-                onChanged: (v) => controller.status.value = v!,
-                items: [
-                  const DropdownMenuItem(
-                    value: StatusFilter.active,
-                    child: Text('All (not deleted)'),
+              SizedBox(
+                width: 240,
+                child: Obx(
+                  () => DropdownButton<StatusFilter>(
+                    isExpanded: true,
+                    value: c.status.value,
+                    onChanged: (v) => c.status.value = v!,
+                    items: [
+                      const DropdownMenuItem(
+                        value: StatusFilter.active,
+                        child: Text('All (not deleted)'),
+                      ),
+                      DropdownMenuItem(
+                        value: StatusFilter.published,
+                        child: Text('Published (${c.liveCount})'),
+                      ),
+                      DropdownMenuItem(
+                        value: StatusFilter.drafts,
+                        child: Text('Drafts (${c.count(NameStatus.draft)})'),
+                      ),
+                      DropdownMenuItem(
+                        value: StatusFilter.changed,
+                        child: Text(
+                          'Unpublished changes '
+                          '(${c.count(NameStatus.changed)})',
+                        ),
+                      ),
+                      DropdownMenuItem(
+                        value: StatusFilter.deleted,
+                        child: Text('Deleted (${c.count(NameStatus.deleted)})'),
+                      ),
+                    ],
                   ),
-                  DropdownMenuItem(
-                    value: StatusFilter.published,
-                    child: Text('Published (${controller.liveCount})'),
-                  ),
-                  DropdownMenuItem(
-                    value: StatusFilter.drafts,
-                    child: Text(
-                      'Drafts (${controller.count(NameStatus.draft)})',
-                    ),
-                  ),
-                  DropdownMenuItem(
-                    value: StatusFilter.changed,
-                    child: Text(
-                      'Unpublished changes '
-                      '(${controller.count(NameStatus.changed)})',
-                    ),
-                  ),
-                  DropdownMenuItem(
-                    value: StatusFilter.deleted,
-                    child: Text(
-                      'Deleted (${controller.count(NameStatus.deleted)})',
-                    ),
-                  ),
-                ],
+                ),
               ),
-            ),
+            ],
           ),
+          const SizedBox(height: 12),
+          Wrap(
+            spacing: 8,
+            runSpacing: 8,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            children: [
+              _Pick<String>(
+                label: 'Gender',
+                value: c.gender,
+                options: const {
+                  'girl': 'Girl',
+                  'boy': 'Boy',
+                  'unisex': 'Unisex',
+                },
+              ),
+              _Pick<String>(
+                label: 'Faith',
+                value: c.faith,
+                options: {for (final f in Vocab.faiths) f: _cap(f)},
+              ),
+              _Pick<String>(
+                label: 'Language',
+                value: c.language,
+                options: {for (final l in Vocab.languages) l: _cap(l)},
+              ),
+              _Pick<String>(
+                label: 'Theme',
+                value: c.theme,
+                options: {for (final t in Vocab.themes) t: _cap(t)},
+              ),
+              _Pick<bool>(
+                label: 'Modern',
+                value: c.modern,
+                options: const {true: 'Modern', false: 'Classic'},
+              ),
+              _Pick<bool>(
+                label: 'Verified',
+                value: c.verified,
+                options: const {true: 'Verified', false: 'Not verified'},
+              ),
+              _Pick<bool>(
+                label: 'Audio',
+                value: c.hasAudio,
+                options: const {true: 'Has audio', false: 'No audio'},
+              ),
+              Obx(
+                () => c.hasExtraFilters
+                    ? TextButton.icon(
+                        onPressed: c.clearFilters,
+                        icon: const Icon(Icons.filter_alt_off_outlined),
+                        label: const Text('Clear filters'),
+                      )
+                    : const SizedBox.shrink(),
+              ),
+            ],
+          ),
+          const SizedBox(height: 8),
           Obx(
-            () => SegmentedButton<String?>(
-              segments: const [
-                ButtonSegment(value: null, label: Text('All')),
-                ButtonSegment(value: 'girl', label: Text('Girl')),
-                ButtonSegment(value: 'boy', label: Text('Boy')),
-                ButtonSegment(value: 'unisex', label: Text('Unisex')),
-              ],
-              selected: {controller.gender.value},
-              onSelectionChanged: (s) => controller.gender.value = s.first,
+            () => Text(
+              'Showing ${c.visible.length} of ${c.statusCount}',
+              style: Theme.of(context).textTheme.bodySmall,
             ),
           ),
         ],
       ),
     );
+  }
+
+  static String _cap(String s) =>
+      s.isEmpty ? s : s[0].toUpperCase() + s.substring(1);
+}
+
+/// A menu choice; [value] null means "any".
+class _Choice<T> {
+  const _Choice(this.value);
+
+  final T? value;
+}
+
+/// A compact "Label: value ▾" filter; "Any" clears it. Highlighted when set.
+class _Pick<T extends Object> extends StatelessWidget {
+  const _Pick({
+    required this.label,
+    required this.value,
+    required this.options,
+  });
+
+  final String label;
+  final Rxn<T> value;
+  final Map<T, String> options;
+
+  @override
+  Widget build(BuildContext context) {
+    final ColorScheme cs = Theme.of(context).colorScheme;
+    return Obx(() {
+      final T? current = value.value;
+      final bool active = current != null;
+      // Wrapped values: a null menu value would count as "cancelled".
+      return PopupMenuButton<_Choice<T>>(
+        tooltip: 'Filter by ${label.toLowerCase()}',
+        onSelected: (choice) => value.value = choice.value,
+        itemBuilder: (_) => [
+          PopupMenuItem<_Choice<T>>(
+            value: _Choice<T>(null),
+            child: Text('Any ${label.toLowerCase()}'),
+          ),
+          for (final MapEntry<T, String> o in options.entries)
+            CheckedPopupMenuItem<_Choice<T>>(
+              value: _Choice<T>(o.key),
+              checked: current == o.key,
+              child: Text(o.value),
+            ),
+        ],
+        child: Container(
+          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+          decoration: BoxDecoration(
+            color: active ? cs.primaryContainer : null,
+            border: Border.all(color: active ? cs.primary : cs.outlineVariant),
+            borderRadius: BorderRadius.circular(20),
+          ),
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Text(active ? '$label: ${options[current]}' : label),
+              const SizedBox(width: 4),
+              const Icon(Icons.arrow_drop_down, size: 18),
+            ],
+          ),
+        ),
+      );
+    });
   }
 }
 
