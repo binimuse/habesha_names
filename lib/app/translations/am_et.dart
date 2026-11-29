@@ -145,6 +145,12 @@ const Map<String, String> amET = {
   LocaleKeys.favoritesClearMessage: 'ይህ @count ስሞችን እና ማስታወሻዎቻቸውን ያስወግዳል።',
   LocaleKeys.favoritesClearConfirm: 'ሁሉንም አጽዳ',
   LocaleKeys.favoritesCleared: 'ተወዳጆች ተጸድተዋል',
+  LocaleKeys.exitTitle: 'ከሐበሻ ስሞች ይውጡ?',
+  LocaleKeys.exitMessage: 'ከመተግበሪያው መውጣት እንደሚፈልጉ እርግጠኛ ነዎት?',
+  LocaleKeys.exitConfirm: 'ውጣ',
+  LocaleKeys.exitStay: 'ቆይ',
+  LocaleKeys.discoverRefreshOffline:
+      'ከአገልጋዩ ጋር መገናኘት አልተቻለም — የተቀመጡ ስሞችዎን እያሳየን ነው።',
   LocaleKeys.navStudio: 'ስቱዲዮ',
   LocaleKeys.studioTitle: 'AI ስቱዲዮ',
   LocaleKeys.studioSubtitle: 'የልጅዎን ስም ለማግኘት ዘመናዊ መሣሪያዎች',

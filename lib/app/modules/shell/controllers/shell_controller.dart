@@ -1,5 +1,7 @@
 import 'dart:async';
 
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:get/get.dart';
 
 import '../../../data/models/couple.dart';
@@ -11,6 +13,7 @@ import '../../../routes/app_pages.dart';
 import '../../../services/analytics_service.dart';
 import '../../../services/notifications_service.dart';
 import '../../../services/partner_service.dart';
+import '../../../translations/locale_keys.dart';
 import '../../search/controllers/search_controller.dart';
 
 enum ShellTab { discover, search, swipe, favorites, studio }
@@ -54,8 +57,36 @@ class ShellController extends GetxController {
 
   void _select(ShellTab tab) => currentTab.value = tab;
 
-  /// Android back: return to Discover before leaving the app.
-  void onBackFromOtherTab() => _select(ShellTab.discover);
+  bool _confirmingExit = false;
+
+  /// Android back: other tabs return to Discover; on Discover, ask before
+  /// leaving the app.
+  Future<void> onBack() async {
+    if (!isOnFirstTab) return _select(ShellTab.discover);
+    if (_confirmingExit) return;
+    _confirmingExit = true;
+    try {
+      final bool? exit = await Get.dialog<bool>(
+        AlertDialog(
+          title: Text(LocaleKeys.exitTitle.tr),
+          content: Text(LocaleKeys.exitMessage.tr),
+          actions: [
+            TextButton(
+              onPressed: () => Get.back(result: false),
+              child: Text(LocaleKeys.exitStay.tr),
+            ),
+            FilledButton(
+              onPressed: () => Get.back(result: true),
+              child: Text(LocaleKeys.exitConfirm.tr),
+            ),
+          ],
+        ),
+      );
+      if (exit == true) await SystemNavigator.pop();
+    } finally {
+      _confirmingExit = false;
+    }
+  }
 
   /// Jumps to the Search tab showing names that match [filter].
   void showInSearch(NameFilter filter) {

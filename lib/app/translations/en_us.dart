@@ -152,6 +152,12 @@ const Map<String, String> enUS = {
       'This removes all @count names and their notes.',
   LocaleKeys.favoritesClearConfirm: 'Clear all',
   LocaleKeys.favoritesCleared: 'Favorites cleared',
+  LocaleKeys.exitTitle: 'Leave Habesha Names?',
+  LocaleKeys.exitMessage: 'Are you sure you want to exit the app?',
+  LocaleKeys.exitConfirm: 'Exit',
+  LocaleKeys.exitStay: 'Stay',
+  LocaleKeys.discoverRefreshOffline:
+      'Couldn’t reach the server — showing your saved names.',
   LocaleKeys.navStudio: 'Studio',
   LocaleKeys.studioTitle: 'AI Studio',
   LocaleKeys.studioSubtitle: 'Smart tools for finding your baby’s name',

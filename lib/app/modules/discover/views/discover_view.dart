@@ -104,12 +104,17 @@ class _Content extends GetView<DiscoverController> {
       const SizedBox(height: AppSpacing.xxxl),
     ];
 
-    return ListView(
-      padding: EdgeInsets.zero,
-      children: sections
-          .animate(interval: 50.ms)
-          .fadeIn(duration: AppDurations.medium)
-          .slideY(begin: 0.04, end: 0, curve: AppCurves.standard),
+    // Pull down to fetch the latest names from the server.
+    return RefreshIndicator(
+      onRefresh: controller.pullToRefresh,
+      child: ListView(
+        physics: const AlwaysScrollableScrollPhysics(),
+        padding: EdgeInsets.zero,
+        children: sections
+            .animate(interval: 50.ms)
+            .fadeIn(duration: AppDurations.medium)
+            .slideY(begin: 0.04, end: 0, curve: AppCurves.standard),
+      ),
     );
   }
 }

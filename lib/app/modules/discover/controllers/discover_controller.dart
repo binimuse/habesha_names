@@ -1,11 +1,14 @@
+import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
 import '../../../core/base/async_controller.dart';
 import '../../../data/models/name_filter.dart';
 import '../../../data/models/name_model.dart';
+import '../../../data/models/sync_result.dart';
 import '../../../data/repositories/names_repository.dart';
 import '../../../routes/app_nav.dart';
 import '../../../services/preferences_service.dart';
+import '../../../translations/locale_keys.dart';
 import '../../shell/controllers/shell_controller.dart';
 
 class DiscoverData {
@@ -64,6 +67,24 @@ class DiscoverController extends AsyncController<DiscoverData> {
   @override
   bool isEmptyValue(DiscoverData value) =>
       value.nameOfDay == null && value.forYou.isEmpty;
+
+  /// Pull-to-refresh: fetch the latest names from Firestore, then redraw
+  /// (name of the day, trending, for you). Offline keeps the saved names.
+  Future<void> pullToRefresh() async {
+    final BuildContext? ctx = Get.context;
+    final ScaffoldMessengerState? messenger = ctx == null
+        ? null
+        : ScaffoldMessenger.maybeOf(ctx);
+    final SyncResult result = await _names.syncFromFirestore();
+    await load(silent: true);
+    if (result.status == SyncStatus.failed) {
+      messenger
+        ?..hideCurrentSnackBar()
+        ..showSnackBar(
+          SnackBar(content: Text(LocaleKeys.discoverRefreshOffline.tr)),
+        );
+    }
+  }
 
   void openName(NameModel name, String heroTag) =>
       AppNav.openName(name, heroTag: heroTag);

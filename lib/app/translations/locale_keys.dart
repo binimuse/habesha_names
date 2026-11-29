@@ -189,6 +189,13 @@ abstract final class LocaleKeys {
   static const String studioSoonMessage = 'studio_soon_message';
   static const String studioSoonJoined = 'studio_soon_joined';
 
+  // Exit confirmation + Discover pull-to-refresh
+  static const String exitTitle = 'exit_title';
+  static const String exitMessage = 'exit_message';
+  static const String exitConfirm = 'exit_confirm';
+  static const String exitStay = 'exit_stay';
+  static const String discoverRefreshOffline = 'discover_refresh_offline';
+
   // Report a mistake (Name detail)
   static const String reportAction = 'report_action';
   static const String reportTitle = 'report_title';

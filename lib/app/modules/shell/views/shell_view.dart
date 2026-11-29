@@ -17,9 +17,11 @@ class ShellView extends GetView<ShellController> {
     return Obx(() {
       final int index = controller.currentTab.value.index;
       return PopScope(
-        canPop: controller.isOnFirstTab,
+        // Back never closes the app directly: other tabs go to Discover,
+        // Discover asks "Are you sure you want to exit?".
+        canPop: false,
         onPopInvokedWithResult: (didPop, _) {
-          if (!didPop) controller.onBackFromOtherTab();
+          if (!didPop) controller.onBack();
         },
         child: Scaffold(
           body: IndexedStack(
