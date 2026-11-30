@@ -55,7 +55,13 @@ class NotificationsService extends GetxService {
       if (initial != null) _onOpened(initial);
       FirebaseMessaging.onMessageOpenedApp.listen(_onOpened);
       if (dailyEnabled.value) {
-        unawaited(FirebaseMessaging.instance.subscribeToTopic(dailyTopic));
+        unawaited(
+          FirebaseMessaging.instance.subscribeToTopic(dailyTopic).catchError((
+            Object e,
+          ) {
+            debugPrint('FCM subscribe failed: $e');
+          }),
+        );
       }
       if (_auth != null && _devices != null) {
         // The FID (Firebase Installation ID) is the direct-send target.
