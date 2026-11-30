@@ -13,6 +13,7 @@ import '../../../routes/app_pages.dart';
 import '../../../services/analytics_service.dart';
 import '../../../services/notifications_service.dart';
 import '../../../services/partner_service.dart';
+import '../../../services/update_service.dart';
 import '../../../translations/locale_keys.dart';
 import '../../search/controllers/search_controller.dart';
 
@@ -43,6 +44,10 @@ class ShellController extends GetxController {
     // A notification may have launched the app before the shell existed.
     if (Get.isRegistered<NotificationsService>()) {
       _openFromPush(Get.find<NotificationsService>().pendingNameId.value);
+    }
+    // Every app open: offer the newer Play release, if there is one.
+    if (Get.isRegistered<UpdateService>()) {
+      unawaited(Get.find<UpdateService>().promptIfAvailable());
     }
   }
 

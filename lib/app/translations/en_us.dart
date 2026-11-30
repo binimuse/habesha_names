@@ -156,6 +156,11 @@ const Map<String, String> enUS = {
   LocaleKeys.exitMessage: 'Are you sure you want to exit the app?',
   LocaleKeys.exitConfirm: 'Exit',
   LocaleKeys.exitStay: 'Stay',
+  LocaleKeys.updateTitle: 'Update available',
+  LocaleKeys.updateMessage:
+      'A new version of Habesha Names is ready with new names and fixes. Update now?',
+  LocaleKeys.updateNow: 'Update',
+  LocaleKeys.updateLater: 'Later',
   LocaleKeys.discoverRefreshOffline:
       'Couldn’t reach the server — showing your saved names.',
   LocaleKeys.navStudio: 'Studio',

@@ -149,6 +149,11 @@ const Map<String, String> amET = {
   LocaleKeys.exitMessage: 'ከመተግበሪያው መውጣት እንደሚፈልጉ እርግጠኛ ነዎት?',
   LocaleKeys.exitConfirm: 'ውጣ',
   LocaleKeys.exitStay: 'ቆይ',
+  LocaleKeys.updateTitle: 'አዲስ ዝማኔ አለ',
+  LocaleKeys.updateMessage:
+      'አዲስ የሐበሻ ስሞች ስሪት በአዳዲስ ስሞችና ማስተካከያዎች ተዘጋጅቷል። አሁን ያዘምኑ?',
+  LocaleKeys.updateNow: 'አዘምን',
+  LocaleKeys.updateLater: 'በኋላ',
   LocaleKeys.discoverRefreshOffline:
       'ከአገልጋዩ ጋር መገናኘት አልተቻለም — የተቀመጡ ስሞችዎን እያሳየን ነው።',
   LocaleKeys.navStudio: 'ስቱዲዮ',

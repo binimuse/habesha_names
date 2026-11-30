@@ -36,6 +36,7 @@ import '../services/settings_service.dart';
 import '../services/storage_service.dart';
 import '../services/report_service.dart';
 import '../services/suggestion_service.dart';
+import '../services/update_service.dart';
 import '../services/vote_service.dart';
 import 'constants/app_constants.dart';
 
@@ -127,6 +128,7 @@ Future<void> bootstrap() async {
     permanent: true,
   );
   Get.put<VoteService>(VoteService(FirestoreVoteRemote(auth)), permanent: true);
+  Get.put<UpdateService>(UpdateService(), permanent: true);
   await Get.putAsync<NotificationsService>(
     () => NotificationsService(
       firebase,
