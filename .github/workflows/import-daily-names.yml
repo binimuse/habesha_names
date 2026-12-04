@@ -1,0 +1,45 @@
+# Adds new names from data/daily/*.csv to Firestore (live `names` collection)
+# whenever a daily file is pushed to main. Existing names are never changed.
+#
+# One-time setup: repo Settings → Secrets and variables → Actions →
+# New repository secret named FIREBASE_SERVICE_ACCOUNT, value = the whole JSON
+# of a service-account key (Firebase console → Project settings →
+# Service accounts → Generate new private key).
+name: Import daily names
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/daily/**.csv"
+  workflow_dispatch:
+
+concurrency:
+  group: import-daily-names
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: functions/package-lock.json
+
+      - run: npm ci --omit=dev
+        working-directory: functions
+
+      - name: Add new names to Firestore
+        working-directory: functions
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          if [ -z "$FIREBASE_SERVICE_ACCOUNT" ]; then
+            echo "::error::Add the FIREBASE_SERVICE_ACCOUNT secret (see the top of this file)."
+            exit 1
+          fi
+          node scripts/import-daily.js
