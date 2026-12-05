@@ -1,0 +1,23 @@
+id,name_latin,name_geez,spellings,gender,languages,faiths,meaning_en,meaning_am,themes,pronunciation,audio_url,syllables,easy_abroad,origin_en,origin_am,nicknames,similar,famous,verified,popularity,modern
+lalise,Lalise,ላሊሴ,Lelise|Laalisee,girl,oromo,neutral,She who shines; bright,የምታበራ፤ ብሩህ,light,la-LEE-se,,3,true,Afaan Oromo,ኦሮምኛ,Lali,iftu|biftu|lalisa,,false,55,false
+bontu,Bontu,ቦንቱ,Boontu|Boontuu,girl,oromo,neutral,Pride; honour,ኩራት፤ ክብር,virtue,BON-tu,,2,true,Afaan Oromo,ኦሮምኛ,Boni,chaltu|boonsa,,false,50,false
+jalane,Jalane,ጃለኔ,Jaallannee|Jalanie,girl,oromo,neutral,Beloved,የተወደደች,love,ja-LA-ne,,3,true,Afaan Oromo,ኦሮምኛ,Jali,jaalala|hawi,,false,35,false
+fayise,Fayise,ፋይሴ,Fayyise|Fayyisee,girl,oromo,neutral,Healer; she who saves,ፈዋሽ፤ አዳኝ,life,fa-YEE-se,,3,true,Afaan Oromo,ኦሮምኛ,,fayisa|ebise,,false,30,false
+toltu,Toltu,ቶልቱ,Toltuu,girl,oromo,neutral,Good; kind,መልካም,virtue,TOL-tu,,2,true,Afaan Oromo,ኦሮምኛ,,tola|chaltu,,false,35,false
+duretti,Duretti,ዱሬቲ,Dureti|Dureettii,girl,oromo,neutral,Rich; wealthy,ሀብታም,,du-RE-ti,,3,true,Afaan Oromo,ኦሮምኛ,Dure,ayantu|milki,,false,35,false
+lalisa,Lalisa,ላሊሳ,Laalisaa|Lelisa,boy,oromo,neutral,One who shines; bright,የሚያበራ፤ ብሩህ,light,la-LEE-sa,,3,true,Afaan Oromo,ኦሮምኛ,,ifa|lalise,,false,50,false
+boonsa,Boonsa,ቦንሳ,Bonsa|Boonsaa,boy,oromo,neutral,Pride; honour,ኩራት፤ ክብር,virtue,BOON-sa,,2,true,Afaan Oromo,ኦሮምኛ,,chala|bontu,,false,40,false
+gemeda,Gemeda,ገመዳ,Gammada|Gammadaa,boy,oromo,neutral,Happy; joyful,ደስተኛ,joy,ge-ME-da,,3,true,Afaan Oromo,ኦሮምኛ,,gemechu|gemechis,,false,40,false
+wegahta,Wegahta,ወጋሕታ,Wegahita,girl,tigrinya,neutral,Dawn,ንጋት,light|nature,we-GAH-ta,,3,false,Tigrinya,ትግርኛ,Wegi,biftu|fiyori,,false,40,false
+kisanet,Kisanet,ቅሳነት,Ksanet|Kesanet,girl,tigrinya,neutral,Calm; peace of mind,ፀጥታ፤ የአእምሮ ሰላም,peace,ki-SA-net,,3,true,Tigrinya,ትግርኛ,Ksi,luwam|selam|simret,,false,55,false
+akberet,Akberet,ኣኽበረት,Akbret|Akeberet,girl,tigrinya,neutral,Honour; respect,ክብር,virtue,ak-BE-ret,,3,true,Tigrinya,ትግርኛ,Aki,asmeret|abrehet,,false,40,false
+rahwa,Rahwa,ራሕዋ,Rahua|Rahiwa,girl,tigrinya,neutral,Relief; ease,እፎይታ፤ ምቾት,peace,RAH-wa,,2,true,Tigrinya,ትግርኛ,,luwam|kisanet,,false,55,false
+merhawit,Merhawit,መርሓዊት,Merhawt|Mearhawit,girl,tigrinya,neutral,Leader; guide,መሪ,strength,mer-HA-wit,,3,false,Tigrinya,ትግርኛ,Meri,merhawi|winta,,false,40,false
+zebib,Zebib,ዘቢብ,Zebibe,girl,tigrinya,neutral,Raisin,ዘቢብ,nature,ze-BEEB,,2,true,Tigrinya,ትግርኛ,Zebi,weyni|freweini,,false,35,false
+natsinet,Natsinet,ናጽነት,Natsnet|Natsenet,girl,tigrinya,neutral,Freedom; independence,ነጻነት,history,NATS-net,,3,false,Tigrinya,ትግርኛ,Natsi,bilise|netsanet,,false,35,false
+ftiwi,Ftiwi,ፍትዊ,Fitiwi|Fetiwi,girl,tigrinya,neutral,Beloved,የተወደደች,love,fi-TI-wi,,3,false,Tigrinya,ትግርኛ,,jalane|fikir,,false,30,false
+awet,Awet,ዓወት,Awot,unisex,tigrinya,neutral,Victory,ድል,strength,ah-WET,,2,true,Tigrinya,ትግርኛ,,haben|chala,,false,50,false
+merhawi,Merhawi,መርሓዊ,Merhawie|Merhaway,boy,tigrinya,neutral,Leader; guide,መሪ,strength,mer-HA-wi,,3,true,Tigrinya,ትግርኛ,,merhawit|mehari,,false,50,false
+mebrahtu,Mebrahtu,መብራህቱ,Mebrahitu|Mebratu,boy,tigrinya,neutral,His light,ብርሃኑ,light,meb-RAH-tu,,3,false,Tigrinya,ትግርኛ,Mebre,mebrat|birhan|berhanu,,false,45,false
+kahsay,Kahsay,ካሕሳይ,Kahsai,boy,tigrinya,neutral,My compensation; consolation,ካሳዬ፤ መጽናኛዬ,hope,KAH-sai,,2,true,Tigrinya,ትግርኛ,,habtom|haileab,,false,45,false
+zerai,Zerai,ዘርኣይ,Zeray|Zere,boy,tigrinya,neutral,My seed; my offspring,ዘሬ፤ ልጄ,life,ze-RAI,,2,true,Tigrinya,ትግርኛ,,yemane|hagos,,false,40,false
