@@ -1,0 +1,23 @@
+id,name_latin,name_geez,spellings,gender,languages,faiths,meaning_en,meaning_am,themes,pronunciation,audio_url,syllables,easy_abroad,origin_en,origin_am,nicknames,similar,famous,verified,popularity,modern
+mestawet,Mestawet,መስታወት,Mestewat|Mestawot,girl,amharic,neutral,Mirror,መስታወት,light|virtue,mes-TA-wet,,3,false,Amharic,አማርኛ,Mesti,konjit|abeba,Mestawet Tufa,false,30,false
+alemnesh,Alemnesh,ዓለምነሽ,Alemenesh|Alemneshe,girl,amharic,neutral,You are the world,ዓለም ነሽ,love|joy,a-lem-NESH,,3,false,Amharic,አማርኛ,Alem,alem|alemitu|aynalem,,false,40,false
+amelework,Amelework,አመለወርቅ,Amelewerk|Amelwork,girl,amharic,neutral,Golden-natured; of golden character,የወርቅ ጠባይ ያላት,virtue,a-me-le-WORK,,4,false,Amharic,አማርኛ,Amele,tiruwork|yeshiwork,,false,25,false
+askale,Askale,አስካለ,Askal|Eskale,girl,amharic|tigrinya,orthodox,Cluster of grapes,የወይን ዘለላ,faith|nature,as-KA-le,,3,false,Ge'ez,ግዕዝ,,mariamawit|tsigemariam,,false,25,false
+wubanchi,Wubanchi,ውባንቺ,Wubanche|Wibanchi,girl,amharic,neutral,You are beautiful,ውብ ነሽ,love|joy,wu-BAN-chi,,3,false,Amharic,አማርኛ,Wubi,wubit|konjit,,false,25,false
+yenealem,Yenealem,የኔዓለም,Yenalem|Yeneallem,girl,amharic,neutral,My world,የእኔ ዓለም,love|joy,ye-ne-A-lem,,4,false,Amharic,አማርኛ,Yene,alemnesh|aynalem,,false,30,false
+tsehaitu,Tsehaitu,ፀሐይቱ,Tsehaytu|Sehaitu,girl,amharic|tigrinya,neutral,Like the sun; radiant,እንደ ፀሐይ ያበራች,light|nature,tse-HAI-tu,,3,false,Amharic,አማርኛ,Tsehay,tsehay|tsehaynesh,,false,20,false
+yemariamwork,Yemariamwork,የማርያምወርቅ,Yemariamworq|Yemariamwerk,girl,amharic,orthodox,Gold of Mary,የማርያም ወርቅ,faith,ye-mar-yam-WORK,,4,false,Amharic,አማርኛ,Yemi,tsigemariam|mariamawit,,false,15,false
+seble,Seble,ሰብለ,Sebele|Sebli,girl,amharic,orthodox,Harvest; crop,ሰብል፤ መከር,nature|faith,SEB-le,,2,true,Ge'ez,ግዕዝ,,wengel|tsige,Seble Wongel,false,35,false
+wengelawit,Wengelawit,ወንጌላዊት,Wongelawit|Wengelawet,girl,amharic|tigrinya,orthodox|protestant|catholic,Woman of the Gospel; evangelist,ወንጌል የምትሰብክ,faith,wen-ge-LA-wit,,4,false,Ge'ez,ግዕዝ,Wengel,wengel|mekdelawit,,false,30,true
+yetnebersh,Yetnebersh,የትነበርሽ,Yetinebersh|Yetnebrsh,girl,amharic,neutral,Where have you been (a longed-for child),የት ነበርሽ,love|hope,yet-ne-BERSH,,3,false,Amharic,አማርኛ,Yeti,,Yetnebersh Nigussie,false,15,false
+genzebe,Genzebe,ገንዘቤ,Genzeb|Ganzebe,girl,amharic,neutral,My treasure; my wealth,ገንዘቤ፤ ሀብቴ,love,gen-ZE-be,,3,false,Amharic,አማርኛ,Genzi,,Genzebe Dibaba,false,35,false
+letesenbet,Letesenbet,ለተሰንበት,Letsenbet|Letesembet,girl,amharic|tigrinya,orthodox,Daughter of the Sabbath,የሰንበት ልጅ,faith,le-te-sen-BET,,4,false,Ge'ez,ግዕዝ,Lete,weletemariam|weleteselassie,Letesenbet Gidey,false,20,false
+kidanemariam,Kidanemariam,ኪዳነማርያም,Kidane Mariam|Kidanemaryam,boy,amharic|tigrinya,orthodox,Covenant of Mary,የማርያም ኪዳን,faith,ki-da-ne-mar-YAM,,5,false,Ge'ez,ግዕዝ,Kidane,kidane|gebremariam,,false,25,false
+gebrekristos,Gebrekristos,ገብረክርስቶስ,Gebre Kristos|Gebrekirstos,boy,amharic|tigrinya,orthodox,Servant of Christ,የክርስቶስ አገልጋይ,faith,geb-re-KRIS-tos,,4,false,Ge'ez,ግዕዝ,Gebre,gebreyesus|gebremariam,,false,25,false
+habtegiorgis,Habtegiorgis,ሀብተጊዮርጊስ,Habte Giyorgis|Habtegiyorgis,boy,amharic|tigrinya,orthodox,Gift of Saint George,የጊዮርጊስ ስጦታ,faith,hab-te-gi-YOR-gis,,5,false,Ge'ez,ግዕዝ,Habte,habte|habtemariam|giorgis,Habte Giyorgis Dinagde,false,25,false
+woldetensae,Woldetensae,ወልደትንሣኤ,Wolde Tensae|Weldetensae,boy,amharic|tigrinya,orthodox,Son of the Resurrection,የትንሣኤ ልጅ,faith|life,wol-de-ten-SA-e,,5,false,Ge'ez,ግዕዝ,Wolde,wolde|tinsae|woldemariam,,false,20,false
+tesfamariam,Tesfamariam,ተስፋማርያም,Tesfa Mariam|Tesfamaryam,boy,amharic|tigrinya,orthodox,Hope of Mary,የማርያም ተስፋ,hope|faith,tes-fa-mar-YAM,,4,false,Ge'ez,ግዕዝ,Tesfa,tesfa|tesfaye|habtemariam,,false,35,false
+walelign,Walelign,ዋለልኝ,Waleligne|Walelegn,boy,amharic,neutral,He has done good for me,መልካም አደረገልኝ,hope|joy,wa-le-LIGN,,3,false,Amharic,አማርኛ,Wale,,Walelign Mekonnen,false,25,false
+yilkal,Yilkal,ይልቃል,Yelkal|Yilqal,boy,amharic,neutral,He excels; he surpasses,ይበልጣል፤ ይልቃል,strength|hope,yil-KAL,,2,true,Amharic,አማርኛ,,tewodros,,false,30,false
+eskinder,Eskinder,እስክንድር,Iskinder|Eskender|Iskindir,boy,amharic,orthodox|neutral,Defender of the people,የሕዝብ ጠባቂ,strength|history,es-kin-DIR,,3,false,Greek,ግሪክኛ,Eski,alazar|tewodros,Eskinder Nega,false,45,false
+matiyas,Matiyas,ማትያስ,Mattias|Matias|Matyas,boy,amharic|tigrinya,orthodox|protestant|catholic,Gift of God,የእግዚአብሔር ስጦታ,faith,ma-TI-yas,,3,true,Hebrew (biblical),ዕብራይስጥ,Mati,matewos|natnael,,false,35,false
