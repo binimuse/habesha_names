@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
+import '../../../widgets/ad_slots.dart';
 import '../../discover/views/discover_view.dart';
 import '../../favorites/views/favorites_view.dart';
 import '../../search/views/search_view.dart';
@@ -34,9 +35,15 @@ class ShellView extends GetView<ShellController> {
               StudioView(),
             ],
           ),
-          bottomNavigationBar: AppBottomNav(
-            selectedIndex: index,
-            onSelected: controller.selectIndex,
+          bottomNavigationBar: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              const BannerAdSlot(safeArea: false),
+              AppBottomNav(
+                selectedIndex: index,
+                onSelected: controller.selectIndex,
+              ),
+            ],
           ),
         ),
       );

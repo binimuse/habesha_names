@@ -25,9 +25,13 @@ abstract final class AppConfig {
   /// Public family-vote page on Firebase Hosting (see hosting/public).
   static const String voteBaseUrl = 'https://habesha-baby-names.web.app/v/';
 
-  /// Master switch for AdMob. Off for now: no SDK init, no banner, native
-  /// or interstitial ads. Turn on once real ad unit ids are in [AdUnits].
-  static const bool adsEnabled = false;
+  /// Master switch for AdMob (SDK init, consent, every ad format).
+  static const bool adsEnabled = true;
+
+  /// Per-format switches. Banners only for now: no full-screen ads.
+  static const bool bannerAdsEnabled = true;
+  static const bool nativeAdsEnabled = false;
+  static const bool interstitialAdsEnabled = false;
 }
 
 abstract final class AppLinks {

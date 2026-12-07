@@ -1,7 +1,10 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 
+import '../core/constants/app_constants.dart';
 import '../core/extensions/context_x.dart';
 import '../services/ads_service.dart';
 import '../theme/app_dimens.dart';
@@ -12,11 +15,15 @@ bool _adsOn() =>
 
 /// Native-ad spacing for long lists: every 12 items, or 0 (no ad slots at
 /// all) when ads are off or the user has Premium.
-int nativeAdEvery() => _adsOn() ? 12 : 0;
+int nativeAdEvery() => AppConfig.nativeAdsEnabled && _adsOn() ? 12 : 0;
 
-/// Adaptive banner (Name detail). Collapses when ads are off or not loaded.
+/// Adaptive banner (above the tab bar; bottom of Name detail). Collapses
+/// when ads are off, the user has Premium, or no ad loaded.
 class BannerAdSlot extends StatefulWidget {
-  const BannerAdSlot({super.key});
+  const BannerAdSlot({super.key, this.safeArea = true});
+
+  /// Pad for the system nav bar. False when something sits below the banner.
+  final bool safeArea;
 
   @override
   State<BannerAdSlot> createState() => _BannerAdSlotState();
@@ -26,23 +33,38 @@ class _BannerAdSlotState extends State<BannerAdSlot> {
   BannerAd? _ad;
   bool _loaded = false;
 
+  bool _requested = false;
+
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    if (_ad != null || !_adsOn()) return;
+    if (_requested || !AppConfig.bannerAdsEnabled) return;
+    if (!Get.isRegistered<AdsService>()) return;
+    _requested = true;
     final int width = MediaQuery.sizeOf(context).width.truncate();
-    AdSize.getLargeAnchoredAdaptiveBannerAdSize(width).then((s) {
-      if (!mounted || s == null) return;
-      _ad = BannerAd(
-        adUnitId: AdUnits.banner,
-        size: s,
-        request: const AdRequest(),
-        listener: BannerAdListener(
-          onAdLoaded: (_) => setState(() => _loaded = true),
-          onAdFailedToLoad: (ad, _) => ad.dispose(),
-        ),
-      )..load();
-    });
+    unawaited(_load(Get.find<AdsService>(), width));
+  }
+
+  Future<void> _load(AdsService ads, int width) async {
+    if (!await ads.ready || !mounted || !ads.showAds) return;
+    final AnchoredAdaptiveBannerAdSize? s =
+        await AdSize.getLargeAnchoredAdaptiveBannerAdSize(width);
+    if (!mounted || s == null) return;
+    final BannerAd banner = _ad = BannerAd(
+      adUnitId: AdUnits.banner,
+      size: s,
+      request: const AdRequest(),
+      listener: BannerAdListener(
+        onAdLoaded: (_) {
+          if (mounted) setState(() => _loaded = true);
+        },
+        onAdFailedToLoad: (ad, _) {
+          ad.dispose();
+          if (identical(_ad, ad)) _ad = null;
+        },
+      ),
+    );
+    await banner.load();
   }
 
   @override
@@ -57,6 +79,7 @@ class _BannerAdSlotState extends State<BannerAdSlot> {
     if (!_loaded || ad == null || !_adsOn()) return const SizedBox.shrink();
     return SafeArea(
       top: false,
+      bottom: widget.safeArea,
       child: SizedBox(
         width: ad.size.width.toDouble(),
         height: ad.size.height.toDouble(),

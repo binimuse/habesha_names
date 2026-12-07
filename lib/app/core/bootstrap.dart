@@ -60,12 +60,8 @@ Future<void> bootstrap() async {
     () => AudioService(offlineCache: () => purchases.isPremium.value),
     fenix: true,
   );
-  unawaited(
-    Get.putAsync<AdsService>(
-      () => AdsService(purchases).init(),
-      permanent: true,
-    ),
-  );
+  // Registered now so the tab-bar banner finds it; it waits on `ready`.
+  unawaited(Get.put<AdsService>(AdsService(purchases), permanent: true).init());
 
   final List<Object> services = await Future.wait<Object>([
     Get.putAsync<DatabaseService>(
