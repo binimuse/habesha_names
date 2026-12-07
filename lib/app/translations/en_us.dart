@@ -384,6 +384,7 @@ const Map<String, String> enUS = {
   LocaleKeys.settingsSuggest: 'Suggest a name',
   LocaleKeys.settingsSuggestHint: 'Missing a name? Tell us.',
   LocaleKeys.settingsPrivacy: 'Privacy policy',
+  LocaleKeys.settingsPrivacyChoices: 'Privacy choices',
   LocaleKeys.settingsRate: 'Rate the app',
   LocaleKeys.settingsLinkFailed: 'Couldn’t open the link.',
   LocaleKeys.suggestTitle: 'Suggest a name',

@@ -105,6 +105,32 @@ class AdsService extends GetxService {
   /// Completes once consent + SDK init are done: true if ads may load.
   Future<bool> get ready => _ready.future;
 
+  /// True where the user must be able to change their ad consent (GDPR).
+  /// Drives the "Privacy choices" row in Settings.
+  final RxBool privacyOptionsRequired = false.obs;
+
+  Future<void> _refreshPrivacyOptions() async {
+    try {
+      privacyOptionsRequired.value =
+          await ConsentInformation.instance
+              .getPrivacyOptionsRequirementStatus() ==
+          PrivacyOptionsRequirementStatus.required;
+    } catch (error) {
+      debugPrint('Privacy options status: $error');
+    }
+  }
+
+  /// Re-opens the consent form so the user can change their choice.
+  Future<void> showPrivacyOptions() async {
+    final Completer<void> done = Completer<void>();
+    await ConsentForm.showPrivacyOptionsForm((FormError? e) {
+      if (e != null) debugPrint('Privacy options: ${e.message}');
+      if (!done.isCompleted) done.complete();
+    });
+    await done.future;
+    await _refreshPrivacyOptions();
+  }
+
   Future<AdsService> init() async {
     if (!_enabled) {
       _ready.complete(false);
@@ -113,6 +139,7 @@ class AdsService extends GetxService {
     bool ok = false;
     try {
       await _gatherConsent();
+      await _refreshPrivacyOptions();
       ok = await ConsentInformation.instance.canRequestAds();
       if (ok) {
         await MobileAds.instance.initialize();

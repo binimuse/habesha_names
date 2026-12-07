@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
 import '../../../core/extensions/context_x.dart';
+import '../../../services/ads_service.dart';
 import '../../../theme/app_dimens.dart';
 import '../../../translations/locale_keys.dart';
 import '../controllers/settings_controller.dart';
@@ -127,6 +128,20 @@ class SettingsView extends GetView<SettingsController> {
                   trailing: const Icon(Icons.open_in_new_rounded, size: 18),
                   onTap: controller.openPrivacy,
                 ),
+                // Only where ad consent law applies (EEA/UK/CH etc.).
+                if (Get.isRegistered<AdsService>())
+                  Obx(() {
+                    final AdsService ads = Get.find<AdsService>();
+                    if (!ads.privacyOptionsRequired.value) {
+                      return const SizedBox.shrink();
+                    }
+                    return ListTile(
+                      contentPadding: EdgeInsets.zero,
+                      leading: const Icon(Icons.manage_accounts_outlined),
+                      title: Text(LocaleKeys.settingsPrivacyChoices.tr),
+                      onTap: ads.showPrivacyOptions,
+                    );
+                  }),
               ],
             ),
           ),

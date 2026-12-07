@@ -362,6 +362,7 @@ const Map<String, String> amET = {
   LocaleKeys.settingsSuggest: 'ስም ይጠቁሙ',
   LocaleKeys.settingsSuggestHint: 'የጎደለ ስም አለ? ይንገሩን።',
   LocaleKeys.settingsPrivacy: 'የግላዊነት መመሪያ',
+  LocaleKeys.settingsPrivacyChoices: 'የግላዊነት ምርጫዎች',
   LocaleKeys.settingsRate: 'መተግበሪያውን ይገምግሙ',
   LocaleKeys.settingsLinkFailed: 'ሊንኩን መክፈት አልተቻለም።',
   LocaleKeys.suggestTitle: 'ስም ይጠቁሙ',

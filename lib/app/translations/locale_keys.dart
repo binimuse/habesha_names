@@ -389,6 +389,7 @@ abstract final class LocaleKeys {
   static const String settingsSuggest = 'settings_suggest';
   static const String settingsSuggestHint = 'settings_suggest_hint';
   static const String settingsPrivacy = 'settings_privacy';
+  static const String settingsPrivacyChoices = 'settings_privacy_choices';
   static const String settingsRate = 'settings_rate';
   static const String settingsLinkFailed = 'settings_link_failed';
   static const String suggestTitle = 'suggest_title';
