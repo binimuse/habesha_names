@@ -1,0 +1,24 @@
+id,name_latin,name_geez,spellings,gender,languages,faiths,meaning_en,meaning_am,themes,pronunciation,audio_url,syllables,easy_abroad,origin_en,origin_am,nicknames,similar,famous,verified,popularity,modern
+kidanemihret,Kidanemihret,ኪዳነምሕረት,Kidanemehret|Kidanemhret,girl,amharic|tigrinya,orthodox,Covenant of Mercy,ኪዳነ ምሕረት,faith,kee-dah-neh-mih-RET,,5,false,Ge'ez,ግዕዝ,Kidu,mihret|maryam|kidist,,false,20,false
+elilta,Elilta,ዕልልታ,Ililta|Elelta,girl,tigrinya|amharic,neutral,Joyful ululation,እልልታ,joy,eh-LIL-tah,,3,true,Tigrinya,ትግርኛ,,haleluya|fasika|semhar,,false,35,false
+etsehiwot,Etsehiwot,ዕፀሕይወት,Itsehiwot|Etsehiwet,girl,amharic,orthodox|protestant|catholic,Tree of life,የሕይወት ዛፍ,life|faith,et-seh-hee-WOT,,4,false,Ge'ez,ግዕዝ,Etse,hiwot|firehiwot|gebrehiwot,,false,30,false
+yeshimebet,Yeshimebet,የሺመቤት,Yeshemebet,girl,amharic,neutral,Lady of a thousand,የሺ እመቤት,virtue,yeh-shee-meh-BET,,4,false,Amharic,አማርኛ,Yeshi,emebet|yeshiwork|yenenesh,Yeshimebet Ali (mother of Emperor Haile Selassie),false,15,false
+yewubdar,Yewubdar,የውብዳር,Yewbdar,girl,amharic,neutral,The height of beauty,የውበት ጥግ,virtue,yeh-woob-DAR,,3,false,Amharic,አማርኛ,,wubit|wubalem|konjit,Yewubdar Gebru (Emahoy Tsegué-Maryam Guèbrou),false,10,false
+tadelech,Tadelech,ታደለች,Tadelch,girl,amharic,neutral,She is fortunate,ዕድለኛ ናት,hope|joy,tah-deh-LECH,,3,false,Amharic,አማርኛ,,tadele|ayantu|milki,,false,30,false
+ejigayehu,Ejigayehu,እጅጋየሁ,Ejegayehu,girl,amharic,neutral,I have seen a great deal,እጅግ አየሁ,joy,eh-jee-gah-YEH-hoo,,5,false,Amharic,አማርኛ,Gigi,bizuayehu|abebayehu|sintayehu,Ejigayehu Shibabaw (Gigi),false,20,false
+lulit,Lulit,ሉሊት,Lulite,girl,amharic,neutral,Pearl,ዕንቁ,nature,loo-LEET,,2,true,Amharic,አማርኛ,Lulu,lula|almaz|konjit,,false,30,false
+kebedech,Kebedech,ከበደች,Kebedesh,girl,amharic,neutral,She is honoured; precious,የከበረች,virtue,keh-beh-DECH,,3,false,Amharic,አማርኛ,Kebe,kebede|tadelech|yeshimebet,Kebedech Tekleab,false,20,false
+wude,Wude,ውዴ,Wudie,girl,amharic,neutral,My beloved,ውዴ,love,WOO-deh,,2,true,Amharic,አማርኛ,,fikir|jalane|habiba,Wude Ayalew,false,30,false
+shitaye,Shitaye,ሽታዬ,Shtaye,girl,amharic,neutral,My fragrance,ሽታዬ,love|nature,shee-TAH-yeh,,3,false,Amharic,አማርኛ,,wude|rehana,Shitaye Eshete,false,25,false
+abdulfetah,Abdulfetah,አብዱልፈታህ,Abdulfeta|Abdulfattah,boy,amharic|oromo|tigrinya,muslim,Servant of the Opener,የከፋቹ ባሪያ,faith,ab-dool-feh-TAH,,4,false,Arabic,ዐረብኛ,Abdu,abdulaziz|abdulkadir|abdurahman,,false,30,false
+abdurezak,Abdurezak,አብዱረዛቅ,Abdurazak|Abdulrazak,boy,amharic|oromo|tigrinya,muslim,Servant of the Provider,የሲሳይ ሰጪው ባሪያ,faith,ab-doo-reh-ZAK,,4,false,Arabic,ዐረብኛ,Abdu,abdurahman|abdulaziz|abdulfetah,,false,25,false
+abdusemed,Abdusemed,አብዱሰመድ,Abdusamad|Abdulsamad,boy,amharic|oromo|tigrinya,muslim,Servant of the Eternal,የዘላለማዊው ባሪያ,faith,ab-doo-seh-MED,,4,false,Arabic,ዐረብኛ,Abdu,abduselam|abdurahman|abdulmalik,,false,20,false
+abduljelil,Abduljelil,አብዱልጀሊል,Abdujelil|Abduljalil,boy,amharic|oromo|tigrinya,muslim,Servant of the Majestic,የግርማዊው ባሪያ,faith,ab-dool-jeh-LEEL,,4,false,Arabic,ዐረብኛ,Abdu,abdulaziz|abdulmalik|abdulkerim,,false,20,false
+abdulhamid,Abdulhamid,አብዱልሐሚድ,Abdulhamed,boy,amharic|oromo|tigrinya,muslim,Servant of the Praiseworthy,የምስጉኑ ባሪያ,faith,ab-dool-hah-MEED,,4,false,Arabic,ዐረብኛ,Abdu,hamid|abdulaziz|abdulkadir,,false,20,false
+abdulbasit,Abdulbasit,አብዱልባሲጥ,Abdulbaset,boy,amharic|oromo|tigrinya,muslim,Servant of the Expander,የሚያሰፋው ባሪያ,faith,ab-dool-BAH-sit,,4,false,Arabic,ዐረብኛ,Abdu,abdurezak|abdulaziz|abdulhakim,,false,15,false
+abdulmenan,Abdulmenan,አብዱልመናን,Abdulmannan|Abdulmanan,boy,amharic|oromo|tigrinya,muslim,Servant of the Bountiful,የቸሩ ባሪያ,faith,ab-dool-meh-NAN,,4,false,Arabic,ዐረብኛ,Abdu,abdurezak|abdulkerim|abdulbasit,,false,15,false
+kemaludin,Kemaludin,ከማሉዲን,Kemaleddin|Kamaluddin,boy,amharic|oromo|tigrinya,muslim,Perfection of the faith,የሃይማኖት ፍጽምና,virtue|faith,keh-mah-loo-DEEN,,4,false,Arabic,ዐረብኛ,Kemal,kemal|jemaludin|nuredin,,false,20,false
+ezedin,Ezedin,ኢዘዲን,Izzeddin|Izzudin|Ezeddin,boy,amharic|oromo|tigrinya,muslim,Glory of the faith,የሃይማኖት ክብር,strength|faith,eh-zeh-DEEN,,3,false,Arabic,ዐረብኛ,,nuredin|shemsedin|kemaludin,,false,25,false
+hayredin,Hayredin,ሀይረዲን,Khairuddin|Kheyredin,boy,amharic|oromo|tigrinya,muslim,Goodness of the faith,የሃይማኖት መልካምነት,virtue|faith,hay-reh-DEEN,,3,false,Arabic,ዐረብኛ,,nuredin|ezedin|jemaludin,,false,20,false
+mifta,Mifta,ሚፍታ,Miftah|Muftah,boy,amharic|oromo|tigrinya,muslim,Key,ቁልፍ,hope,MIF-tah,,2,true,Arabic,ዐረብኛ,,munir|fuad|anwar,,false,25,false
+jawar,Jawar,ጀዋር,Jawhar|Jewar,boy,amharic|oromo|tigrinya,muslim,Jewel; gem,ዕንቁ,virtue,jah-WAR,,2,true,Arabic,ዐረብኛ,,munir|jemal|nabil,,false,25,false
