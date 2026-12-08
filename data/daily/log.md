@@ -4,3 +4,4 @@
 - 2026-12-05: 22: 9 Afaan Oromo (6 girls, 3 boys), 13 Tigrinya (8 girls, 4 boys, 1 unisex).
 - 2026-12-06: 22: 13 Amharic/Ge'ez and Orthodox girls, 9 Orthodox compound and Amharic boys.
 - 2026-12-07: 23: 11 Amharic/Ge'ez and Orthodox girls, 12 Muslim/Arabic boys (Abdul- and -din compounds).
+- 2026-12-08: 8: 6 girls (3 Amharic, Helen, Siham Muslim, Dehab Tigrinya), 2 Oromo boys (Lencho, Galgalo). Confident Oromo/Tigrinya names are running low.

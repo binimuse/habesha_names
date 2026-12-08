@@ -1,0 +1,9 @@
+id,name_latin,name_geez,spellings,gender,languages,faiths,meaning_en,meaning_am,themes,pronunciation,audio_url,syllables,easy_abroad,origin_en,origin_am,nicknames,similar,famous,verified,popularity,modern
+adanech,Adanech,አዳነች,Adanach,girl,amharic,neutral,She saved,አዳነች,hope,ah-dah-NECH,,3,false,Amharic,አማርኛ,,,Adanech Abebe,false,30,false
+meselech,Meselech,መሰለች,Meselesh,girl,amharic,neutral,She resembled,መሰለች,,meh-seh-LECH,,3,false,Amharic,አማርኛ,Mesi,,Meselech Melkamu,false,20,false
+rekik,Rekik,ረቂቅ,Rekiq,girl,amharic,neutral,"Delicate, refined",ረቂቅ,virtue,reh-KEEK,,2,true,Amharic,አማርኛ,Reki,,,false,40,false
+helen,Helen,ሄለን,Hellen|Elen,girl,amharic|tigrinya,neutral,"Torch, bright light",ችቦ፣ ብሩህ ብርሃን,light,HEH-len,,2,true,Greek,ግሪክኛ,,,Helen Meles,false,60,false
+siham,Siham,ሲሃም,Seham,girl,amharic|oromo,muslim,Arrows,ቀስቶች,strength,see-HAHM,,2,true,Arabic,ዐረብኛ,,,,false,30,false
+dehab,Dehab,ደሃብ,Dahab,girl,tigrinya,neutral|muslim,Gold,ወርቅ,virtue,DEH-hab,,2,true,Arabic,ዐረብኛ,,,,false,30,false
+lencho,Lencho,ሌንጮ,Leencoo|Lencha,boy,oromo,neutral,Lion,አንበሳ,strength,LEN-cho,,2,true,Afaan Oromo,ኦሮምኛ,,,Lencho Leta,false,25,false
+galgalo,Galgalo,ጋልጋሎ,Galgallo,boy,oromo,neutral,Born in the evening,ምሽት የተወለደ,life,gal-GAH-lo,,3,false,Afaan Oromo,ኦሮምኛ,,,,false,15,false
