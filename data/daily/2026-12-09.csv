@@ -1,0 +1,23 @@
+id,name_latin,name_geez,spellings,gender,languages,faiths,meaning_en,meaning_am,themes,pronunciation,audio_url,syllables,easy_abroad,origin_en,origin_am,nicknames,similar,famous,verified,popularity,modern
+meymuna,Meymuna,መይሙና,Maymuna|Maimuna,girl,amharic|oromo|tigrinya,muslim,Blessed; fortunate,የተባረከች,joy|faith,may-MOO-nah,,3,true,Arabic,ዐረብኛ,Meymu,mubarek|saada|aisha,Maymuna bint al-Harith (wife of the Prophet),false,35,false
+bedriya,Bedriya,በድሪያ,Badriya|Bedria,girl,amharic|oromo|tigrinya,muslim,Like the full moon,እንደ ሙሉ ጨረቃ,light|nature,bed-REE-yah,,3,true,Arabic,ዐረብኛ,Bedru,bedru|munira|nuria,,false,30,false
+fetiya,Fetiya,ፈቲያ,Fethiya|Fathiya|Fetia,girl,amharic|oromo|tigrinya,muslim,Victory; opening,ድል,strength|hope,feh-TEE-yah,,3,true,Arabic,ዐረብኛ,,hikma|hamdiya|nuria,,false,35,false
+mekiya,Mekiya,መኪያ,Makiya|Mekia|Makkiya,girl,amharic|oromo|tigrinya,muslim,From Mecca,ከመካ የሆነች,faith|history,meh-KEE-yah,,3,true,Arabic,ዐረብኛ,,medina|nuria|hamdiya,,false,30,false
+hanifa,Hanifa,ሀኒፋ,Hanifah|Haniffa,girl,amharic|oromo|tigrinya,muslim,Upright; true in faith,ቀጥተኛ እምነት ያላት,faith|virtue,ha-NEE-fah,,3,true,Arabic,ዐረብኛ,,hanif|sadik|siddiq,,false,25,false
+nejiba,Nejiba,ነጂባ,Najiba|Najeeba,girl,amharic|oromo|tigrinya,muslim,Noble; of good birth,የተከበረች,virtue,neh-JEE-bah,,3,true,Arabic,ዐረብኛ,,nejib|nabila|nejat,,false,25,false
+kulsum,Kulsum,ኩልሱም,Kulthum|Kalsum,girl,amharic|oromo|tigrinya,muslim,Round-cheeked; plump-faced,ሙሉ ጉንጭ ያላት,history,kool-SOOM,,2,true,Arabic,ዐረብኛ,,fatuma|zeyneb|rukiya,Umm Kulthum (daughter of the Prophet),false,20,false
+hajira,Hajira,ሀጂራ,Hajar|Hajera,girl,amharic|oromo|tigrinya,muslim,Hagar (wife of Abraham),የአብርሃም ሚስት አጋር,faith|history,ha-JEE-rah,,3,true,Arabic,ዐረብኛ,,hawa|asiya|maryam,Hajar (mother of Ismail),false,25,false
+shemsiya,Shemsiya,ሸምሲያ,Shamsiya|Shemsia,girl,amharic|oromo|tigrinya,muslim,Like the sun; radiant,እንደ ፀሐይ,light|nature,shem-SEE-yah,,3,true,Arabic,ዐረብኛ,,shemsu|shemsedin|tsehay,,false,25,false
+asegedech,Asegedech,አሰገደች,Asegedesh,girl,amharic,neutral,She made others bow,አሰገደች,strength,ah-seh-geh-DECH,,4,false,Amharic,አማርኛ,Asegu,adanech|meselech,,false,20,false
+elfinesh,Elfinesh,እልፍነሽ,Elfnesh|Elfenesh,girl,amharic,neutral,You are beyond counting,እልፍ ነሽ,joy,el-fih-NESH,,3,false,Amharic,አማርኛ,Elfi,mulunesh|alemnesh,,false,20,false
+yalemwork,Yalemwork,ያለምወርቅ,Yalemwerk|Yalem,girl,amharic,neutral,Gold of the world,የዓለም ወርቅ,virtue,yah-lem-WORK,,3,false,Amharic,አማርኛ,Yalem,tiruwork|yeshiwork|amelework,,false,20,false
+wudinesh,Wudinesh,ውድነሽ,Wudnesh|Wedinesh,girl,amharic,neutral,You are precious,ውድ ነሽ,love,woo-dih-NESH,,3,false,Amharic,አማርኛ,Wudi,wude|wubit|tesfanesh,,false,20,false
+tenaye,Tenaye,ጤናዬ,Tenayie,girl,amharic,neutral,My health; my wellbeing,ጤናዬ,life|joy,teh-NAH-yeh,,3,true,Amharic,አማርኛ,Teni,hiwot|selam,,false,20,false
+muluwork,Muluwork,ሙሉወርቅ,Muluwerk,girl,amharic,neutral,Pure gold,ሙሉ ወርቅ,virtue,moo-loo-WORK,,3,false,Amharic,አማርኛ,Mulu,mulu|tiruwork|yeshiwork,,false,20,false
+lakech,Lakech,ላቀች,Lakesh,girl,amharic,neutral,She excelled,ላቀች,strength,lah-KECH,,2,true,Amharic,አማርኛ,,adanech|meselech|asegedech,,false,15,false
+minase,Minase,ምናሴ,Menase|Manasseh,boy,amharic|tigrinya,orthodox|protestant|catholic,Causing to forget (Manasseh),የሚያስረሳ,faith|hope,mih-NAH-seh,,3,true,Hebrew (biblical),ዕብራይስጥ,Mini,ephrem|robel|yosef,Manasseh (Bible),false,40,false
+gebretsadik,Gebretsadik,ገብረጻድቅ,Gebre-Tsadik|Gebretsadek,boy,amharic|tigrinya,orthodox,Servant of the righteous,የጻድቅ አገልጋይ,faith,geb-reh-TSAH-dik,,4,false,Ge'ez,ግዕዝ,Gebre,gebre|gebremedhin|gebrekidan,,false,20,false
+habtewold,Habtewold,ሀብተወልድ,Habte-Wold|Habtewolde,boy,amharic|tigrinya,orthodox,Gift of the Son,የወልድ ስጦታ,faith,hab-teh-WOLD,,3,false,Ge'ez,ግዕዝ,Habte,habte|habtemariam|habtegiorgis,,false,20,false
+tekleab,Tekleab,ተክለአብ,Tekle-Ab|Teklab,boy,amharic|tigrinya,orthodox,Plant of the Father,የአብ ተክል,faith,tek-leh-AB,,3,false,Ge'ez,ግዕዝ,Tekle,tekle|teklehaimanot|teklemichael,,false,25,false
+kidanewold,Kidanewold,ኪዳነወልድ,Kidane-Wold|Kidanewolde,boy,amharic|tigrinya,orthodox,Covenant of the Son,የወልድ ኪዳን,faith,kee-dah-neh-WOLD,,4,false,Ge'ez,ግዕዝ,Kidane,kidane|kidanemariam|kidanemihret,,false,20,false
+fikreyesus,Fikreyesus,ፍቅረኢየሱስ,Fikre-Yesus,boy,amharic|tigrinya,orthodox|protestant,Love of Jesus,የኢየሱስ ፍቅር,faith|love,fik-reh-YEH-sus,,4,false,Ge'ez,ግዕዝ,Fikre,fikre|fikremariam|haileyesus,,false,25,false

@@ -5,3 +5,4 @@
 - 2026-12-06: 22: 13 Amharic/Ge'ez and Orthodox girls, 9 Orthodox compound and Amharic boys.
 - 2026-12-07: 23: 11 Amharic/Ge'ez and Orthodox girls, 12 Muslim/Arabic boys (Abdul- and -din compounds).
 - 2026-12-08: 8: 6 girls (3 Amharic, Helen, Siham Muslim, Dehab Tigrinya), 2 Oromo boys (Lencho, Galgalo). Confident Oromo/Tigrinya names are running low.
+- 2026-12-09: 22: 16 girls (9 Ethiopian Muslim -iya/classic Arabic names, 7 Amharic -nesh/-work/-ech names), 6 boys (Minase, 5 Orthodox Ge'ez compounds).
