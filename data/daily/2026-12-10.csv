@@ -1,0 +1,14 @@
+id,name_latin,name_geez,spellings,gender,languages,faiths,meaning_en,meaning_am,themes,pronunciation,audio_url,syllables,easy_abroad,origin_en,origin_am,nicknames,similar,famous,verified,popularity,modern
+hewan,Hewan,ሔዋን,Hewen|Hiwan,girl,amharic|tigrinya,orthodox|protestant|catholic,Living; mother of all the living (Eve),ሕያው፤ የሕያዋን ሁሉ እናት,life|faith,heh-WAN,,2,true,Hebrew (biblical),ዕብራይስጥ,Hewi,hawa|hiwot|hirut,,false,45,false
+workitu,Workitu,ወርቅቱ,Workito|Werkitu,girl,amharic|oromo,neutral,Her gold; golden one,ወርቋ,virtue,work-EE-too,,3,false,Amharic,አማርኛ,Worki,werkinesh|yeshiwork|tiruwork,Workitu Ayanu (athlete),false,30,false
+adhanet,Adhanet,ኣድሓነት,Adhanat|Adhanit,girl,tigrinya,orthodox|protestant|catholic,Salvation,መዳን,faith|hope,ad-HAH-net,,3,false,Tigrinya,ትግርኛ,Adhi,medhanit|natsinet|simret,,false,35,false
+muna,Muna,ሙና,Mouna|Mona,girl,amharic|oromo|tigrinya,muslim,Wishes; hopes,ምኞቶች,hope,MOO-nah,,2,true,Arabic,ዐረብኛ,,amal|amani|nada,,false,40,false
+sherifa,Sherifa,ሸሪፋ,Sharifa|Sherifah,girl,amharic|oromo|tigrinya,muslim,Noble; honourable,የተከበረች,virtue,sheh-REE-fah,,3,true,Arabic,ዐረብኛ,Sheri,sharif|karima|malika,,false,35,false
+saliha,Saliha,ሳሊሃ,Saleha|Salha,girl,amharic|oromo|tigrinya,muslim,Righteous; virtuous,ጻድቅ፤ በጎ,virtue|faith,SAH-lee-hah,,3,true,Arabic,ዐረብኛ,,salih|sabira|tahira,,false,30,false
+goitom,Goitom,ጎይቶም,Goytom|Ghoitom,boy,tigrinya,neutral,Their lord; their master,ጌታቸው,strength,goy-TOM,,2,true,Tigrinya,ትግርኛ,Goiti,habtom|kibrom|yemane,,false,40,false
+haftom,Haftom,ሃፍቶም,Haftum,boy,tigrinya,neutral,Their wealth; their riches,ሀብታቸው,strength,haf-TOM,,2,true,Tigrinya,ትግርኛ,,habtom|kibrom|goitom,,false,35,false
+kiflom,Kiflom,ክፍሎም,Kflom|Kiflum,boy,tigrinya,neutral,Their portion; their share,ድርሻቸው,life,kif-LOM,,2,true,Tigrinya,ትግርኛ,,habtom|kibrom|goitom,,false,35,false
+asmerom,Asmerom,ኣስመሮም,Asmerum,boy,tigrinya,neutral,Unite them,አንድ አድርጋቸው,peace,as-meh-ROM,,3,true,Tigrinya,ትግርኛ,Asme,asmeret|habtom|kibrom,,false,30,false
+zerayakob,Zerayakob,ዘርአያዕቆብ,Zera Yakob|Zara Yaqob|Zerayacob,boy,amharic|tigrinya,orthodox,Seed of Jacob,የያዕቆብ ዘር,faith|history,zeh-rah-YAH-kob,,5,false,Ge'ez,ግዕዝ,Zera,yakob|gebremariam|teklehaimanot,Emperor Zara Yaqob|Zera Yacob (philosopher),false,15,false
+hafiz,Hafiz,ሐፊዝ,Hafez|Hafis,boy,amharic|oromo|tigrinya,muslim,Guardian; one who knows the Quran by heart,ጠባቂ፤ ቁርኣንን በቃሉ የያዘ,faith,HAH-fiz,,2,true,Arabic,ዐረብኛ,,hakim|hamid|sharif,,false,30,false
+mahdi,Mahdi,መህዲ,Mehdi|Mahady,boy,amharic|oromo|tigrinya,muslim,Rightly guided,በትክክል የተመራ,faith,MAH-dee,,2,true,Arabic,ዐረብኛ,,hidaya|rashid|mohammed,,false,30,false

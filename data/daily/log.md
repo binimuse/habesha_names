@@ -6,3 +6,4 @@
 - 2026-12-07: 23: 11 Amharic/Ge'ez and Orthodox girls, 12 Muslim/Arabic boys (Abdul- and -din compounds).
 - 2026-12-08: 8: 6 girls (3 Amharic, Helen, Siham Muslim, Dehab Tigrinya), 2 Oromo boys (Lencho, Galgalo). Confident Oromo/Tigrinya names are running low.
 - 2026-12-09: 22: 16 girls (9 Ethiopian Muslim -iya/classic Arabic names, 7 Amharic -nesh/-work/-ech names), 6 boys (Minase, 5 Orthodox Ge'ez compounds).
+- 2026-12-10: 13: 6 girls (Hewan biblical, Workitu Amharic, Adhanet Tigrinya, Muna/Sherifa/Saliha Muslim), 7 boys (Goitom, Haftom, Kiflom, Asmerom Tigrinya -om names; Zerayakob Ge'ez; Hafiz, Mahdi Muslim). Dropped Ruth/Joel/Kidan/Alemwork as near-duplicates of existing names.
