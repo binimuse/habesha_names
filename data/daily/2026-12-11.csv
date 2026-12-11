@@ -1,0 +1,12 @@
+id,name_latin,name_geez,spellings,gender,languages,faiths,meaning_en,meaning_am,themes,pronunciation,audio_url,syllables,easy_abroad,origin_en,origin_am,nicknames,similar,famous,verified,popularity,modern
+destaye,Destaye,ደስታዬ,Destay,girl,amharic,neutral,My joy,ደስታዬ,joy,des-TAH-yay,,3,false,Amharic,አማርኛ,Desti,desta,,false,40,false
+abaynesh,Abaynesh,አባይነሽ,,girl,amharic,neutral,You are like the Nile,እንደ አባይ ነሽ,nature,ah-bai-NESH,,3,false,Amharic,አማርኛ,,alemnesh|tsehaynesh,,false,30,false
+hareg,Hareg,ሐረግ,,girl,amharic,neutral,"Vine, lineage",ሐረግ,nature,HAH-reg,,2,true,Amharic,አማርኛ,,haregewoin,,false,35,false
+ayalnesh,Ayalnesh,አያልነሽ,,girl,amharic,neutral,You are mighty,ኃያል ነሽ,strength,ah-yahl-NESH,,3,false,Amharic,አማርኛ,,belaynesh|alemnesh,,false,25,false
+ametemariam,Amete Mariam,አመተ ማርያም,Ametemariam,girl,amharic|tigrinya,orthodox,Handmaid of Mary,የማርያም አገልጋይ,faith,ah-meh-teh-MAR-yam,,5,false,Ge'ez,ግዕዝ,Amete,weletemariam|tsigemariam,,false,20,false
+rigat,Rigat,ርግኣት,Regat,girl,tigrinya,neutral,"Calm, tranquility",እርጋታ,peace,rih-GAAT,,2,true,Tigrinya,ትግርኛ,,selam,,false,30,false
+ferida,Ferida,ፈሪዳ,Farida,girl,amharic|oromo,muslim,"Unique, precious gem",ልዩ እና ውድ ዕንቁ,virtue,feh-REE-dah,,3,true,Arabic,ዐረብኛ,,nafisa,,false,35,false
+rashida,Rashida,ረሺዳ,Reshida,girl,amharic|oromo,muslim,Rightly guided,በቀና መንገድ የተመራች,virtue|faith,rah-SHEE-dah,,3,true,Arabic,ዐረብኛ,,rashid|hidaya,,false,30,false
+enbakom,Enbakom,ዕንባቆም,Enbaqom|Habakkuk,boy,amharic|tigrinya,orthodox|protestant|catholic,Embrace,ዕቅፍ,faith,en-bah-KOM,,3,false,Hebrew (biblical),ዕብራይስጥ,,yonas|nahom,Abba Enbaqom,false,10,false
+nehemia,Nehemia,ነህምያ,Nehemiah,boy,amharic|tigrinya,protestant|orthodox|catholic,Comforted by God,እግዚአብሔር ያጽናናል,faith|hope,neh-heh-MEE-ah,,4,true,Hebrew (biblical),ዕብራይስጥ,,ezra,,false,25,false
+israel,Israel,እስራኤል,Esrael,boy,amharic|tigrinya,orthodox|protestant|catholic,He struggles with God,ከእግዚአብሔር ጋር የታገለ,faith|strength,is-rah-EL,,3,true,Hebrew (biblical),ዕብራይስጥ,,yakob,,false,40,false
