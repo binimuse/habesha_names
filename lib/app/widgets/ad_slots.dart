@@ -7,6 +7,7 @@ import 'package:google_mobile_ads/google_mobile_ads.dart';
 import '../core/constants/app_constants.dart';
 import '../core/extensions/context_x.dart';
 import '../services/ads_service.dart';
+import '../services/analytics_service.dart';
 import '../theme/app_dimens.dart';
 import '../translations/locale_keys.dart';
 
@@ -56,9 +57,18 @@ class _BannerAdSlotState extends State<BannerAdSlot> {
       request: const AdRequest(),
       listener: BannerAdListener(
         onAdLoaded: (_) {
+          final AnalyticsService? analytics = AnalyticsService.maybe;
+          if (analytics != null) unawaited(analytics.adLoaded());
           if (mounted) setState(() => _loaded = true);
         },
-        onAdFailedToLoad: (ad, _) {
+        onAdFailedToLoad: (ad, LoadAdError error) {
+          debugPrint('Banner failed: ${error.code} ${error.message}');
+          final AnalyticsService? analytics = AnalyticsService.maybe;
+          if (analytics != null) {
+            unawaited(
+              analytics.adFailed(code: error.code, message: error.message),
+            );
+          }
           ad.dispose();
           if (identical(_ad, ad)) _ad = null;
         },

@@ -67,6 +67,17 @@ class AnalyticsService extends GetxService {
     'item_id': productId,
   });
 
+  /// A banner that failed to load: [code] is the AdMob error code
+  /// (0 internal, 1 invalid request, 2 network, 3 no fill).
+  Future<void> adFailed({required int code, required String message}) =>
+      _log('ad_load_failed', {
+        'code': code,
+        'message': message.length > 100 ? message.substring(0, 100) : message,
+      });
+
+  /// A banner that loaded and was shown.
+  Future<void> adLoaded() => _log('ad_loaded', {'format': 'banner'});
+
   Future<void> _log(String name, Map<String, Object> params) async {
     if (!_enabled) return;
     try {
