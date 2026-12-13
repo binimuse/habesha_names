@@ -1,0 +1,12 @@
+id,name_latin,name_geez,spellings,gender,languages,faiths,meaning_en,meaning_am,themes,pronunciation,audio_url,syllables,easy_abroad,origin_en,origin_am,nicknames,similar,famous,verified,popularity,modern
+lielt,Lielt,ልዕልት,Liolt|Leilt,girl,amharic|tigrinya,neutral,Princess,ልዕልት,virtue,lee-ULT,,2,true,Ge'ez,ግዕዝ,Lili,makeda|nigist,,false,40,true
+fetlework,Fetlework,ፈትለወርቅ,Fetlewerk|Fetle Work,girl,amharic|tigrinya,neutral,Golden thread,የወርቅ ፈትል,virtue,fet-leh-WORK,,3,false,Amharic,አማርኛ,Fetle,tsehaywork|tiruwork,,false,20,false
+kelemework,Kelemework,ቀለመወርቅ,Kelemewerk|Kelem Work,girl,amharic,neutral,Colour of gold,የወርቅ ቀለም,virtue,keh-leh-meh-WORK,,4,false,Amharic,አማርኛ,Kelem,fetlework|tiruwork,,false,15,false
+birknesh,Birknesh,ብርቅነሽ,Birkinesh|Birqnesh,girl,amharic,neutral,You are rare and precious,ብርቅ ነሽ,virtue|love,birk-NESH,,2,false,Amharic,አማርኛ,Birki,abaynesh|ayalnesh,,false,20,false
+weletepetros,Weletepetros,ወለተጴጥሮስ,Woletepetros|Walatta Petros,girl,amharic|tigrinya,orthodox,Daughter of Peter,የጴጥሮስ ልጅ,faith|history,weh-leh-teh-PET-ros,,5,false,Ge'ez,ግዕዝ,Welete,weletemariam|weleteselassie|petros,Saint Walatta Petros,false,10,false
+momina,Momina,ሞሚና,Mumina|Muminah,girl,amharic|oromo|tigrinya,muslim,Believer; faithful woman,አማኝ,faith,moh-MEE-nah,,3,true,Arabic,ዐረብኛ,Momi,iman|amina,,false,35,false
+gebregziabher,Gebregziabher,ገብረእግዚአብሔር,Gebre Egziabher|Gebreegziabher|Gebrezgiabher,boy,amharic|tigrinya,orthodox,Servant of God,የእግዚአብሔር አገልጋይ,faith,geb-reh-eg-zee-ah-BHER,,6,false,Ge'ez,ግዕዝ,Gebre,gebremichael|gebreyesus|gebrekristos,,false,35,false
+woldeab,Woldeab,ወልደአብ,Weldeab|Wolde Ab,boy,amharic|tigrinya,orthodox,Son of the Father,የአብ ልጅ,faith,wol-deh-AB,,3,false,Ge'ez,ግዕዝ,Wolde,woldemariam|woldegiorgis,Woldeab Woldemariam,false,25,false
+tesfamichael,Tesfamichael,ተስፋሚካኤል,Tesfa Michael|Tesfamikael,boy,amharic|tigrinya,orthodox,Hope of Michael,የሚካኤል ተስፋ,hope|faith,tes-fa-mee-kah-EL,,5,false,Ge'ez,ግዕዝ,Tesfa,tesfamariam|mikael|gebremichael,,false,35,false
+tesfaldet,Tesfaldet,ተስፋልደት,Tesfalidet|Tesfa Lidet,boy,tigrinya,orthodox,Hope of the Nativity,የልደት ተስፋ,hope|faith,tes-fal-DET,,3,false,Ge'ez,ግዕዝ,Tesfa,tesfamariam|tesfom|lidet,,false,35,false
+bedasa,Bedasa,በዳሳ,Badhaasaa|Bedassa,boy,oromo,neutral,Reward; prize,ሽልማት,joy,beh-DAH-sah,,3,true,Afaan Oromo,ኦሮምኛ,,boru|lencho|milkesa,,false,30,false
