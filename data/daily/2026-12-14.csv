@@ -1,0 +1,21 @@
+id,name_latin,name_geez,spellings,gender,languages,faiths,meaning_en,meaning_am,themes,pronunciation,audio_url,syllables,easy_abroad,origin_en,origin_am,nicknames,similar,famous,verified,popularity,modern
+birikti,Birikti,ብርክቲ,Brikti|Berikti,girl,tigrinya,neutral,Blessed,የተባረከች,faith|joy,bir-KIH-tee,,3,true,Tigrinya,ትግርኛ,Biri,bereket|ebise|tiblets,,false,45,false
+lideta,Lideta,ልደታ,Lidetta,girl,amharic,orthodox,Nativity of Saint Mary,የቅድስት ማርያም ልደት,faith|life,lih-DEH-tah,,3,true,Ge'ez,ግዕዝ,,lidet|mariamawit|mahlet,,false,30,false
+weletegiorgis,Weletegiorgis,ወለተጊዮርጊስ,Woletegiorgis|Walatta Giyorgis,girl,amharic|tigrinya,orthodox,Daughter of Saint George,የቅዱስ ጊዮርጊስ ልጅ,faith,weh-leh-teh-gee-YOR-gis,,6,false,Ge'ez,ግዕዝ,Welete,weletemariam|weleteselassie|weletepetros,,false,12,false
+weletemichael,Weletemichael,ወለተሚካኤል,Woletemichael|Weletemikael,girl,amharic|tigrinya,orthodox,Daughter of Saint Michael,የቅዱስ ሚካኤል ልጅ,faith,weh-leh-teh-mee-kah-EL,,6,false,Ge'ez,ግዕዝ,Welete,weletemariam|weleteselassie|weletepetros,,false,12,false
+etagegnehu,Etagegnehu,እታገኘሁ,Etagegn,girl,amharic,neutral,I found a sister,እኅት አገኘሁ,love|joy,eh-tah-geh-NYEH-hoo,,5,false,Amharic,አማርኛ,Etu,etenesh|wondimagegn,,false,20,false
+mengsteab,Mengsteab,መንግስተኣብ,Mengisteab|Mengstab,boy,tigrinya,orthodox|catholic,Kingdom of the Father,የአብ መንግሥት,faith,men-gis-teh-AB,,4,false,Tigrinya,ትግርኛ,Mengs,mengistu|haileab|kibreab,,false,30,false
+habtezion,Habtezion,ሃብተጽዮን,Habtetsion|Habtetsiyon,boy,tigrinya,orthodox,Gift of Zion,የጽዮን ስጦታ,faith,hab-teh-tsi-YON,,4,false,Tigrinya,ትግርኛ,Habte,habte|habtom|tsion,,false,25,false
+woldemichael,Woldemichael,ወልደሚካኤል,Weldemichael|Woldemikael,boy,amharic|tigrinya,orthodox,Son of Saint Michael,የቅዱስ ሚካኤል ልጅ,faith,wol-deh-mee-kah-EL,,5,false,Ge'ez,ግዕዝ,Wolde,woldemariam|woldegiorgis|gebremichael,,false,25,false
+wondimagegn,Wondimagegn,ወንድማገኝ,Wondmagegn|Wendimagegn,boy,amharic,neutral,Found a brother,ወንድም አገኘ,love|joy,won-dih-mah-GEGN,,4,false,Amharic,አማርኛ,Wondi,wondimu|etagegnehu,,false,30,false
+yitayal,Yitayal,ይታያል,Yitayale,boy,amharic,neutral,He will be seen,ይታያል,hope|light,yih-tah-YAL,,3,false,Amharic,አማርኛ,Yitu,yibeltal|yilkal,,false,30,false
+yibeltal,Yibeltal,ይበልጣል,Yibeltale,boy,amharic,neutral,He will surpass others,ይበልጣል,strength|hope,yih-bel-TAL,,3,false,Amharic,አማርኛ,,yitayal|yilkal|yitbarek,,false,35,false
+yidnekachew,Yidnekachew,ይድነቃቸው,Yednekachew,boy,amharic,neutral,May they marvel,ይደነቁ,joy,yid-neh-KAH-chew,,4,false,Amharic,አማርኛ,Yidne,yitayal|yibeltal,,false,20,false
+dagnachew,Dagnachew,ዳኛቸው,Daniachew,boy,amharic,neutral,Their judge,ዳኛቸው,strength|virtue,dah-NYAH-chew,,3,false,Amharic,አማርኛ,Dagne,dagne|tamiru,,false,30,false
+sileshi,Sileshi,ስለሺ,Seleshi|Sileshe,boy,amharic,neutral,Worth a thousand,በሺ ፋንታ,strength,sih-LEH-shee,,3,true,Amharic,አማርኛ,,kassa|tesfaye,,false,35,false
+bulcha,Bulcha,ቡልቻ,Bulchaa,boy,oromo,neutral,Leader; one who governs,መሪ፤ አስተዳዳሪ,strength|history,BUL-chah,,2,true,Afaan Oromo,ኦሮምኛ,,gudina|abdisa|tolera,,false,30,false
+abeselom,Abeselom,አቤሴሎም,Absalom|Abeselam,boy,amharic|tigrinya,orthodox|protestant|catholic,Father of peace,የሰላም አባት,peace|faith,ah-beh-seh-LOM,,4,true,Hebrew (biblical),ዕብራይስጥ,Abesh,shalom|selam|solomon,,false,40,false
+milkias,Milkias,ሚልክያስ,Milkiyas,boy,amharic|tigrinya,orthodox|protestant|catholic,My messenger,መልእክተኛዬ,faith,mil-KEE-yas,,3,true,Hebrew (biblical),ዕብራይስጥ,Milki,mikiyas|nehemia|enbakom,,false,40,false
+mudesir,Mudesir,ሙደሲር,Mudessir|Mudassir,boy,amharic|oromo,muslim,The one wrapped in a cloak,የተከናነበው,faith,moo-DEH-seer,,3,false,Arabic,ዐረብኛ,,muzemil|mohammed,,false,35,false
+muzemil,Muzemil,ሙዘሚል,Muzammil|Muzemel,boy,amharic|oromo,muslim,The one wrapped in garments,የተጠቀለለው,faith,moo-zeh-MEEL,,3,false,Arabic,ዐረብኛ,,mudesir|mohammed,,false,35,false
+mukerem,Mukerem,ሙከረም,Mukarram|Mukerrem,boy,amharic|oromo,muslim,Honored; respected,የተከበረ,virtue,moo-KEH-rem,,3,false,Arabic,ዐረብኛ,,mubarek|kemal,,false,30,false
