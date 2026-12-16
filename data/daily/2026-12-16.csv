@@ -1,0 +1,25 @@
+id,name_latin,name_geez,spellings,gender,languages,faiths,meaning_en,meaning_am,themes,pronunciation,audio_url,syllables,easy_abroad,origin_en,origin_am,nicknames,similar,famous,verified,popularity,modern
+ayehush,Ayehush,አየሁሽ,Ayehushe,girl,amharic,neutral,I have seen you,አንቺን አየሁ,joy|love,ah-YEH-hush,,3,false,Amharic,አማርኛ,,ayelech,,false,20,false
+etaferahu,Etaferahu,እታፈራሁ,Etaferaw|Itaferahu,girl,amharic,neutral,I have gained a sister,እህት አገኘሁ,love|joy,eh-tah-feh-RAH-hoo,,5,false,Amharic,አማርኛ,,etagegnehu|etenesh,,false,20,false
+enatalem,Enatalem,እናታለም,Enat Alem|Enataleme,girl,amharic,neutral,Mother is the world,እናት ዓለም ናት,love,eh-nah-tah-LEM,,4,false,Amharic,አማርኛ,,enatnesh|aynalem,,false,20,false
+yetimwork,Yetimwork,የትምወርቅ,Yetemwork|Yetimworq,girl,amharic,neutral,"Gold anywhere, precious everywhere",የትም ቦታ ወርቅ የሆነች,virtue,yeh-tim-WORK,,3,false,Amharic,አማርኛ,,yalemwork|yeshiwork,,false,12,false
+beletech,Beletech,በለጠች,Beletetch|Belletech,girl,amharic,neutral,"She surpassed, she excelled",ከሌሎች የበለጠች,strength,beh-leh-TETCH,,3,false,Amharic,አማርኛ,,belete|lakech,,false,25,false
+lomi,Lomi,ሎሚ,Lommi,girl,amharic,neutral,"Lemon, lime",የሎሚ ፍሬ,nature,LOH-mee,,2,true,Amharic,አማርኛ,,birtukan,,false,20,false
+welela,Welela,ወለላ,Wolela|Welella,girl,amharic,neutral,Pure strained honey,የተጣራ ንጹሕ ማር,nature|joy,weh-leh-LAH,,3,true,Amharic,አማርኛ,,,,false,20,false
+hibist,Hibist,ኅብስት,Hibest|Hebist,girl,amharic|tigrinya,orthodox,"Bread, the blessed bread",የተባረከ እንጀራ፣ ኅብስት,faith|life,hih-BIST,,2,true,Ge'ez,ግዕዝ,,meba,,false,25,false
+maedot,Maedot,ማዕዶት,Maidot|Ma'edot,girl,amharic|tigrinya,orthodox,Crossing over; the Easter passage,መሻገሪያ፣ ከፋሲካ በኋላ ያለው ዕለት,faith|hope,mah-eh-DOT,,3,true,Ge'ez,ግዕዝ,,fasika|tinsae,,false,35,true
+mistir,Mistir,ምሥጢር,Mistire|Mestir,girl,amharic|tigrinya,orthodox|neutral,"Mystery, secret",ስውር ነገር,faith,mis-TEER,,2,true,Ge'ez,ግዕዝ,,,,false,25,true
+letekidan,Letekidan,ለተኪዳን,Lete Kidan|Letekidane,girl,tigrinya,orthodox,Daughter of the Covenant,የኪዳን ልጅ,faith,leh-teh-kee-DAHN,,4,false,Tigrinya,ትግርኛ,,letebrhan|kidanemihret,,false,25,false
+medhin,Medhin,መድኅን,Medhn|Medhen,girl,tigrinya,orthodox,"Salvation, saviour",መዳኛ፣ አዳኝ,faith|hope,med-HIN,,2,true,Tigrinya,ትግርኛ,,medhanit,,false,35,false
+kibra,Kibra,ክብራ,Kebra|Kbra,girl,tigrinya,orthodox|neutral,"Her honour, her glory",የእሷ ክብር,virtue,kib-RAH,,2,true,Tigrinya,ትግርኛ,,kibrom,,false,30,false
+mizan,Mizan,ሚዛን,Meezan,girl,tigrinya,neutral,"Balance, scales",መመዘኛ፣ እኩልነት,virtue,mee-ZAHN,,2,true,Tigrinya,ትግርኛ,,,,false,25,false
+hiriti,Hiriti,ሕሪቲ,Hirity|Hriti,girl,tigrinya,orthodox|neutral,Chosen one,የተመረጠች,virtue,hih-REE-tee,,3,true,Tigrinya,ትግርኛ,,hiruy,,false,20,false
+delina,Delina,ደሊና,Dellina,girl,tigrinya,neutral,"We wanted, we wished for",ፈለግን፣ ተመኘን,love|hope,deh-LEE-nah,,3,true,Tigrinya,ትግርኛ,,timnit,,false,35,true
+lubaba,Lubaba,ሉባባ,Lubabah|Lubaaba,girl,amharic|oromo|tigrinya,muslim,"Innermost essence, the pure core",የነገር ፍሬ፣ ንጹሕ ልብ,virtue,loo-BAH-bah,,3,true,Arabic,ዐረብኛ,,lubna,,false,25,false
+faiza,Faiza,ፋይዛ,Fayza|Faizah|Faeza,girl,amharic|oromo|tigrinya,muslim,"Victorious, successful",አሸናፊ፣ ስኬታማ,strength|joy,FAH-ee-zah,,3,true,Arabic,ዐረብኛ,,fozia,,false,35,false
+kemila,Kemila,ከሚላ,Kamila|Kamilah,girl,amharic|oromo|tigrinya,muslim,"Perfect, complete",ፍጹም፣ ሙሉ,virtue,keh-MEE-lah,,3,true,Arabic,ዐረብኛ,,kemal|jemila,,false,25,false
+redia,Redia,ረዲያ,Radiya|Rediya|Radia,girl,amharic|oromo|tigrinya,muslim,"Content, well pleased",የረካች፣ ደስተኛ,peace|joy,reh-DEE-yah,,3,true,Arabic,ዐረብኛ,,redwan,,false,25,false
+abinet,Abinet,አብነት,Abenet|Abnet,unisex,amharic|tigrinya,neutral,"Example, role model",ምሳሌ፣ አርአያ,virtue,ab-eh-NET,,3,true,Ge'ez,ግዕዝ,,araya,,false,40,false
+gidey,Gidey,ግደይ,Gidei|Gday,unisex,tigrinya,neutral,"My share, my portion",ድርሻዬ,joy,gih-DAY,,2,true,Tigrinya,ትግርኛ,,fantaye,,false,35,false
+hiruy,Hiruy,ኅሩይ,Heruy|Hiruye,boy,amharic|tigrinya,orthodox|neutral,"Chosen, elect",የተመረጠ,virtue|faith,hih-ROO-ee,,3,true,Ge'ez,ግዕዝ,,hiriti,Heruy Wolde Selassie (writer and diplomat),false,35,false
+duressa,Duressa,ዱሬሳ,Dureessa|Duresa,boy,oromo,neutral,"Rich, wealthy",ሀብታም,joy,doo-RES-sah,,3,true,Afaan Oromo,ኦሮምኛ,,duretti|habtamu,,false,35,false
