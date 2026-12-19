@@ -1,0 +1,14 @@
+id,name_latin,name_geez,spellings,gender,languages,faiths,meaning_en,meaning_am,themes,pronunciation,audio_url,syllables,easy_abroad,origin_en,origin_am,nicknames,similar,famous,verified,popularity,modern
+samrawit,Samrawit,ሳምራዊት,Samirawit,girl,amharic|tigrinya,orthodox|protestant|catholic,Woman of Samaria,የሰማርያ ሴት,faith,sahm-RAH-wit,,3,false,Ge'ez,ግዕዝ,Sami,mekdelawit,,false,55,false
+nazrawit,Nazrawit,ናዝራዊት,Nazirawit,girl,amharic|tigrinya,orthodox|protestant|catholic,Woman of Nazareth,የናዝሬት ሴት,faith,nahz-RAH-wit,,3,false,Ge'ez,ግዕዝ,,nazret|mekdelawit,,false,50,false
+tihitina,Tihitina,ትሕትና,Tihtina|Tehetena,girl,amharic,neutral,Humility,ትሕትና,virtue,tih-tih-NAH,,3,false,Ge'ez,ግዕዝ,,tigist,,false,35,false
+getenesh,Getenesh,ጌጤነሽ,Getenech|Getinesh,girl,amharic,neutral,You are my ornament,ጌጤ ነሽ,love|joy,geh-teh-NESH,,3,false,Amharic,አማርኛ,,etenesh,,false,25,false
+hadnet,Hadnet,ሓድነት,Hadinet,girl,tigrinya,neutral,Unity,አንድነት,peace,HAD-net,,2,true,Tigrinya,ትግርኛ,,selam,,false,20,false
+berihu,Berihu,ብሩህ,Birihu|Berhu,boy,tigrinya|amharic,neutral,Bright,ብሩህ,light,beh-REE-hoo,,3,false,Ge'ez,ግዕዝ,,berhanu|birhan,Berihu Aregawi,false,30,false
+hadush,Hadush,ሓዱሽ,Haddush|Hadish,boy,tigrinya,neutral,New,አዲስ,hope|life,hah-DOOSH,,2,true,Tigrinya,ትግርኛ,,addis,,false,25,false
+tekie,Tekie,ተኪኤ,,boy,tigrinya,neutral,One who takes the place of another,ተተኪ,hope,teh-KEE-eh,,3,false,Tigrinya,ትግርኛ,,,,false,20,false
+alemseged,Alemseged,ዓለምሰገድ,Alemsegid,boy,amharic|tigrinya,neutral,The world bowed to him,ዓለም ሰገደለት,history|strength,ah-lem-SEH-ged,,4,false,Amharic,አማርኛ,,alemayehu|alem,,false,20,false
+endalkachew,Endalkachew,እንዳልካቸው,Endelkachew|Indalkachew,boy,amharic,neutral,As you told them,እንደነገርካቸው,hope,en-dahl-KAH-chew,,4,false,Amharic,አማርኛ,,,Endelkachew Makonnen,false,25,false
+adugna,Adugna,አዱኛ,Adunya,boy,amharic,neutral,Worldly wealth and good fortune,ሀብትና ዕድል,joy,ah-DOON-yah,,3,false,Amharic,አማርኛ,,,,false,25,false
+amsalu,Amsalu,አምሳሉ,Amsallu,boy,amharic,neutral,His likeness,የእሱ አምሳያ,love,ahm-SAH-loo,,3,false,Amharic,አማርኛ,,amsale,,false,30,false
+amin,Amin,አሚን,Ameen,boy,amharic|oromo,muslim,"Trustworthy, faithful",ታማኝ,virtue|faith,ah-MEEN,,2,true,Arabic,ዐረብኛ,,mohammedamin,,false,40,false
