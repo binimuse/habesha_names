@@ -1,0 +1,21 @@
+id,name_latin,name_geez,spellings,gender,languages,faiths,meaning_en,meaning_am,themes,pronunciation,audio_url,syllables,easy_abroad,origin_en,origin_am,nicknames,similar,famous,verified,popularity,modern
+zinet,Zinet,ዚነት,Zinat|Zeenat,girl,amharic,muslim,"Adornment, beauty",ጌጥ ውበት,virtue,zee-NET,,2,true,Arabic,ዐረብኛ,,,,false,35,false
+tselot,Tselot,ጸሎት,Tsilot,girl,amharic,orthodox|protestant,Prayer,ጸሎት,faith,tseh-LOT,,2,false,Ge'ez,ግዕዝ,,misgana|wudasse,,false,30,false
+bizuwork,Bizuwork,ብዙወርቅ,Bizuworq,girl,amharic,neutral,Much gold,ብዙ ወርቅ,virtue,bee-zoo-WORK,,3,false,Amharic,አማርኛ,Bizu,bizunesh|yeshiwork,,false,25,false
+meskel-kibra,Meskel Kibra,መስቀል ክብራ,Mesqel Kebra|Meskelkibra,girl,amharic,orthodox,Glory of the Cross,የመስቀል ክብር,faith|history,mes-KEL kib-RA,,4,false,Ge'ez,ግዕዝ,,kristos-semra|weletepetros,Meskel Kibra (wife of King Lalibela),false,5,false
+gebregiorgis,Gebregiorgis,ገብረጊዮርጊስ,Gebre Giorgis|Gebregiyorgis,boy,amharic|tigrinya,orthodox,Servant of Saint George,የቅዱስ ጊዮርጊስ አገልጋይ,faith,geb-reh-gee-YOR-gis,,5,false,Ge'ez,ግዕዝ,Gebre,gebremichael|woldegiorgis,,false,30,false
+gebreyohannes,Gebreyohannes,ገብረዮሐንስ,Gebre Yohannes,boy,amharic|tigrinya,orthodox,Servant of Saint John,የቅዱስ ዮሐንስ አገልጋይ,faith,geb-reh-yo-HAN-nes,,5,false,Ge'ez,ግዕዝ,Gebre,gebremichael|yohannes,,false,25,false
+gebreab,Gebreab,ገብረአብ,Gebre Ab,boy,amharic|tigrinya,orthodox,Servant of the Father,የአብ አገልጋይ,faith,geb-reh-AB,,3,false,Ge'ez,ግዕዝ,Gebre,woldeab|tekleab,,false,25,false
+habtemichael,Habtemichael,ሀብተሚካኤል,Habte Michael|Habtemikael,boy,amharic|tigrinya,orthodox,Gift of Saint Michael,የቅዱስ ሚካኤል ስጦታ,faith,hab-teh-mee-ka-EL,,5,false,Ge'ez,ግዕዝ,Habte,habtemariam|habtegiorgis,,false,25,false
+habteab,Habteab,ሀብተአብ,Habte Ab,boy,tigrinya|amharic,orthodox,Gift of the Father,የአብ ስጦታ,faith,hab-teh-AB,,3,false,Ge'ez,ግዕዝ,Habte,habtom|woldeab,,false,25,false
+hailemichael,Hailemichael,ኃይለሚካኤል,Haile Michael|Hailemikael,boy,amharic|tigrinya,orthodox,Power of Saint Michael,የቅዱስ ሚካኤል ኃይል,faith|strength,hai-leh-mee-ka-EL,,5,false,Ge'ez,ግዕዝ,Haile,hailemariam|haileselassie,,false,30,false
+hailegiorgis,Hailegiorgis,ኃይለጊዮርጊስ,Haile Giorgis|Hailegiyorgis,boy,amharic|tigrinya,orthodox,Power of Saint George,የቅዱስ ጊዮርጊስ ኃይል,faith|strength,hai-leh-gee-YOR-gis,,5,false,Ge'ez,ግዕዝ,Haile,hailemariam|woldegiorgis,,false,25,false
+teklemariam,Teklemariam,ተክለማርያም,Tekle Mariam,boy,amharic|tigrinya,orthodox,Plant of Mary,የማርያም ተክል,faith,tek-leh-MAR-yam,,4,false,Ge'ez,ግዕዝ,Tekle,teklehaimanot|teklemichael,,false,25,false
+teklegiorgis,Teklegiorgis,ተክለጊዮርጊስ,Tekle Giorgis|Tekle Giyorgis,boy,amharic|tigrinya,orthodox,Plant of Saint George,የቅዱስ ጊዮርጊስ ተክል,faith|history,tek-leh-gee-YOR-gis,,5,false,Ge'ez,ግዕዝ,Tekle,teklemichael|woldegiorgis,Emperor Tekle Giyorgis II,false,20,false
+woldeyohannes,Woldeyohannes,ወልደዮሐንስ,Wolde Yohannes|Weldeyohannes,boy,amharic|tigrinya,orthodox,Son of Saint John,የዮሐንስ ልጅ,faith,wol-deh-yo-HAN-nes,,5,false,Ge'ez,ግዕዝ,Wolde,woldemichael|yohannes,,false,25,false
+tesfagiorgis,Tesfagiorgis,ተስፋጊዮርጊስ,Tesfa Giorgis|Tesfagiyorgis,boy,tigrinya|amharic,orthodox,Hope of Saint George,የቅዱስ ጊዮርጊስ ተስፋ,faith|hope,tes-fah-gee-YOR-gis,,5,false,Ge'ez,ግዕዝ,Tesfa,tesfamichael|tesfamariam,,false,30,false
+tesfazion,Tesfazion,ተስፋጽዮን,Tesfa Zion|Tesfatsion,boy,tigrinya|amharic,orthodox,Hope of Zion,የጽዮን ተስፋ,faith|hope,tes-fah-tsee-YON,,4,false,Ge'ez,ግዕዝ,Tesfa,tesfamariam|habtezion,,false,30,false
+asfawossen,Asfawossen,አስፋወሰን,Asfa Wossen|Asfawosen,boy,amharic,neutral,Expand the border,ወሰንን አስፋ,history|strength,as-fah-WOS-sen,,4,false,Amharic,አማርኛ,Asfa,asfaw,Crown Prince Asfa Wossen,false,10,false
+negasi,Negasi,ነጋሲ,Negassi,boy,tigrinya|amharic,neutral,"King, ruler",ንጉሥ ገዢ,strength|history,neh-GAH-see,,3,true,Ge'ez,ግዕዝ,,negash|negussie,,false,30,false
+guyo,Guyo,ጉዮ,Guyyo,boy,oromo,neutral,Born during the day,በቀን የተወለደ,nature,GOO-yo,,2,true,Afaan Oromo,ኦሮምኛ,,galgalo,,false,20,false
+halkano,Halkano,ሃልካኖ,,boy,oromo,neutral,Born at night,በሌሊት የተወለደ,nature,hal-KAH-no,,3,true,Afaan Oromo,ኦሮምኛ,,galgalo|guyo,,false,15,false
