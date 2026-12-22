@@ -1,0 +1,17 @@
+id,name_latin,name_geez,spellings,gender,languages,faiths,meaning_en,meaning_am,themes,pronunciation,audio_url,syllables,easy_abroad,origin_en,origin_am,nicknames,similar,famous,verified,popularity,modern
+ibtisam,Ibtisam,ኢብቲሳም,Ibtisaam|Ebtisam,girl,amharic|oromo,muslim,Smile,ፈገግታ,joy,ib-ti-SAM,,3,true,Arabic,ዐረብኛ,Ibti,intisar|basma,,false,30,false
+sajida,Sajida,ሳጂዳ,Sajidah|Sejida,girl,amharic|oromo,muslim,One who bows down in prayer,በጸሎት ለአምላክ የምትሰግድ,faith,SAA-ji-da,,3,true,Arabic,ዐረብኛ,,abida,,false,25,false
+abida,Abida,አቢዳ,Abidah|Aabida,girl,amharic|oromo,muslim,Worshipper of God,አምላክን የምታመልክ,faith,AA-bi-da,,3,true,Arabic,ዐረብኛ,,sajida,,false,25,false
+fikriya,Fikriya,ፊክሪያ,Fikria|Fekriya,girl,amharic|oromo,muslim,"Thoughtful, intellectual",አሳቢ፣ አስተዋይ,virtue,fik-REE-ya,,3,true,Arabic,ዐረብኛ,,shukriya,,false,25,false
+zulfa,Zulfa,ዙልፋ,Zulfah,girl,amharic|oromo,muslim,Nearness to God,ወደ አምላክ መቅረብ,faith,ZUL-fa,,2,true,Arabic,ዐረብኛ,,,,false,25,false
+salima,Salima,ሳሊማ,Selima|Salimah,girl,amharic|oromo,muslim,"Safe, sound and peaceful",ጤናማ፣ ሰላማዊ,peace,sa-LEE-ma,,3,true,Arabic,ዐረብኛ,,saliha,,false,30,false
+manal,Manal,ማናል,Menal,girl,amharic|oromo,muslim,Achievement,ስኬት,hope,ma-NAAL,,2,true,Arabic,ዐረብኛ,,,,false,25,false
+fadila,Fadila,ፋዲላ,Fedila|Fadilah,girl,amharic|oromo,muslim,Virtuous,በጎ ምግባር ያላት,virtue,fa-DEE-la,,3,true,Arabic,ዐረብኛ,,saliha,,false,25,false
+weletegebriel,Weletegebriel,ወለተገብርኤል,Woletegebriel|Welete Gabriel,girl,amharic|tigrinya,orthodox,Daughter of Gabriel,የገብርኤል ልጅ,faith,we-le-te-geb-ri-EL,,6,false,Ge'ez,ግዕዝ,Welete,weletegiorgis|weletemichael|weldegebriel,,false,20,false
+yalemzewd,Yalemzewd,ያለምዘውድ,Yalem Zewd|Yalemzewdu,girl,amharic,neutral,Crown of the world,የዓለም ዘውድ,history,ya-lem-ZEWD,,3,false,Amharic,አማርኛ,Yalem,zewditu|zewdnesh,,false,20,false
+fithawi,Fithawi,ፍትሓዊ,Fitihawi|Fthawi,boy,tigrinya,neutral,"Just, fair",ፍትሐዊ,virtue,fit-HA-wi,,3,false,Tigrinya,ትግርኛ,Fitsh,,,false,35,false
+hailemelekot,Hailemelekot,ኃይለመለኮት,Haile Melekot|Hailemelekut,boy,amharic,orthodox,Power of the Godhead,የመለኮት ኃይል,faith|strength,hai-le-me-le-KOT,,5,false,Ge'ez,ግዕዝ,Haile,hailemariam|hailemichael|hailegiorgis,Negus Haile Melekot of Shewa,false,15,false
+gebrehanna,Gebrehanna,ገብረሐና,Gebre Hanna|Gebrehana,boy,amharic,orthodox,Servant of Saint Anne,የቅድስት ሐና አገልጋይ,faith,geb-re-HAN-na,,4,false,Ge'ez,ግዕዝ,Gebre,gebremariam|gebremichael,Aleqa Gebre Hanna,false,15,false
+zerabruk,Zerabruk,ዘርአብሩክ,Zera Buruk|Zerabiruk,boy,amharic|tigrinya,orthodox,Seed of the blessed one,የብሩክ ዘር,faith,ze-ra-BRUK,,3,false,Ge'ez,ግዕዝ,,zerayakob,Abune Zera Buruk,false,15,false
+murad,Murad,ሙራድ,Mourad,boy,amharic|oromo,muslim,"Desire, goal",ምኞት፣ ግብ,hope,mu-RAAD,,2,true,Arabic,ዐረብኛ,,,,false,30,false
+selahadin,Selahadin,ሰላሀዲን,Salahadin|Salahuddin|Selahaddin,boy,amharic|oromo,muslim,Righteousness of the faith,የሃይማኖት ጽድቅ,faith|history,se-la-ha-DIN,,4,false,Arabic,ዐረብኛ,Selah,nuredin|kemaludin,,false,30,false
