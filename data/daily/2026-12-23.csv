@@ -1,0 +1,15 @@
+id,name_latin,name_geez,spellings,gender,languages,faiths,meaning_en,meaning_am,themes,pronunciation,audio_url,syllables,easy_abroad,origin_en,origin_am,nicknames,similar,famous,verified,popularity,modern
+wubnesh,Wubnesh,ውብነሽ,Wubinesh|Webnesh,girl,amharic,neutral,You are beautiful,ውብ ነሽ,love,wub-NESH,,2,false,Amharic,አማርኛ,Wubi,wubit|wubet,,false,30,false
+tirufat,Tirufat,ትሩፋት,Trufat|Tiruffat,girl,amharic|tigrinya,orthodox,"Virtues, good deeds",በጎ ምግባር,virtue|faith,tee-ru-FAT,,3,false,Ge'ez,ግዕዝ,Tiru,,,false,25,false
+mare,Mare,ማሬ,,girl,amharic,neutral,My honey,የኔ ማር,love,MAH-ray,,2,true,Amharic,አማርኛ,,,Mare Dibaba,false,30,false
+axumawit,Axumawit,አክሱማዊት,Aksumawit|Akusumawit,girl,amharic|tigrinya,neutral,Woman of Aksum,የአክሱም ሴት,history,ak-su-MAH-wit,,4,false,Amharic,አማርኛ,Axu,ethiopia,Axumawit Embaye,false,15,true
+habitam,Habitam,ሀብታም,Habtam,girl,amharic,neutral,"Rich, wealthy",ሀብታም,hope,ha-bi-TAM,,3,false,Amharic,አማርኛ,,,Habitam Alemu,false,15,false
+waganesh,Waganesh,ዋጋነሽ,Wagenesh,girl,amharic,neutral,You are precious,ውድ ነሽ,love,wa-ga-NESH,,3,false,Amharic,አማርኛ,,wagaye,Waganesh Mekasha,false,20,false
+zersenay,Zersenay,ዘረሰናይ,Zeresenay|Zerasenay,boy,tigrinya,neutral,Seed of goodness,የመልካም ዘር,virtue,zer-se-NAY,,3,false,Tigrinya,ትግርኛ,Zeru,zerai,Zersenay Tadese,false,25,false
+miruts,Miruts,ምሩጽ,Mirutse|Mruts,boy,tigrinya,neutral,Chosen,የተመረጠ,virtue,mi-RUTS,,2,false,Tigrinya,ትግርኛ,,,Miruts Yifter,false,20,false
+abdurahim,Abdurahim,አብዱራሂም,Abdulrahim|Abdurehim,boy,amharic|oromo,muslim,Servant of the Most Merciful,የአዛኙ ባሪያ,faith,ab-du-ra-HEEM,,4,false,Arabic,ዐረብኛ,,abdurahman|rahima,,false,30,false
+ayenew,Ayenew,አየነው,Ayenaw,boy,amharic,neutral,We saw him,አየነው,joy,ah-ye-NEW,,3,false,Amharic,አማርኛ,,,,false,35,false
+agegnehu,Agegnehu,አገኘሁ,Agegnew|Agegnu,boy,amharic,neutral,I have found,አገኘሁ,joy,a-geny-NEH-u,,4,false,Amharic,አማርኛ,,,,false,30,false
+atnafu,Atnafu,አጥናፉ,Atinafu,boy,amharic,neutral,His horizon,አድማሱ,hope,at-NA-fu,,3,false,Amharic,አማርኛ,,,,false,30,false
+bekalu,Bekalu,በቃሉ,Bekal,boy,amharic,neutral,By his word,በቃሉ,faith,be-KA-lu,,3,true,Amharic,አማርኛ,,,,false,30,false
+firew,Firew,ፍሬው,Frew,boy,amharic,neutral,His fruit,ፍሬው,life,FREE-ew,,2,false,Amharic,አማርኛ,,,,false,30,false
