@@ -1,0 +1,12 @@
+id,name_latin,name_geez,spellings,gender,languages,faiths,meaning_en,meaning_am,themes,pronunciation,audio_url,syllables,easy_abroad,origin_en,origin_am,nicknames,similar,famous,verified,popularity,modern
+roba,Roba,ሮባ,Rooba,boy,oromo,neutral,Rain,ዝናብ,nature,ROH-ba,,2,true,Afaan Oromo,ኦሮምኛ,,,,false,30,false
+bikila,Bikila,ቢቂላ,Biqila|Bekila,boy,oromo,neutral,Sprout; seedling,ቡቃያ,nature|life,bee-KEE-la,,3,true,Afaan Oromo,ኦሮምኛ,,,,false,20,false
+abate,Abate,አባቴ,Abatie,boy,amharic,neutral,My father,አባቴ,love,a-BA-tay,,3,true,Amharic,አማርኛ,,,,false,30,false
+gizaw,Gizaw,ጊዛው,Gizau,boy,amharic,neutral,His time,ጊዜው,hope,gee-ZAW,,2,true,Amharic,አማርኛ,,gizachew,,false,25,false
+teshale,Teshale,ተሻለ,Teshalle,boy,amharic,neutral,He became better,ተሻለ,hope,te-SHA-le,,3,true,Amharic,አማርኛ,,,,false,20,false
+mesay,Mesay,መሳይ,Messay,boy,amharic,neutral,Resembling; looking alike,የሚመስል,love,me-SAI,,2,true,Amharic,አማርኛ,,,,false,25,false
+kibru,Kibru,ክብሩ,Kebru,boy,amharic,neutral,His glory,ክብሩ,virtue,KIB-ru,,2,true,Amharic,አማርኛ,,kibret,,false,20,false
+haddis,Haddis,ሐዲስ,Hadis,boy,amharic,neutral,New,አዲስ,hope|life,HAD-dis,,2,true,Ge'ez,ግዕዝ,,addis,Haddis Alemayehu,false,15,false
+bealu,Bealu,በዓሉ,Beaalu,boy,amharic,orthodox,On his feast day,በበዓሉ ቀን,faith|joy,be-A-lu,,3,false,Amharic,አማርኛ,,,Bealu Girma,false,10,false
+tsadkan,Tsadkan,ጻድቃን,Tsadqan,boy,tigrinya,orthodox,The righteous ones,ጻድቃን,virtue|faith,TSAD-kan,,2,false,Ge'ez,ግዕዝ,,,Tsadkan Gebretensae,false,10,false
+aman,Aman,አማን,,boy,amharic|tigrinya|oromo,muslim|neutral,Safety; peace,ሰላምና ደህንነት,peace,a-MAN,,2,true,Arabic,ዐረብኛ,,,,false,50,false
