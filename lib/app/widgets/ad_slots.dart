@@ -1,15 +1,12 @@
 import 'dart:async';
 
+import 'package:applovin_max/applovin_max.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:google_mobile_ads/google_mobile_ads.dart';
 
 import '../core/constants/app_constants.dart';
-import '../core/extensions/context_x.dart';
 import '../services/ads_service.dart';
 import '../services/analytics_service.dart';
-import '../theme/app_dimens.dart';
-import '../translations/locale_keys.dart';
 
 bool _adsOn() =>
     Get.isRegistered<AdsService>() && Get.find<AdsService>().showAds;
@@ -18,8 +15,9 @@ bool _adsOn() =>
 /// all) when ads are off or the user has Premium.
 int nativeAdEvery() => AppConfig.nativeAdsEnabled && _adsOn() ? 12 : 0;
 
-/// Adaptive banner (above the tab bar; bottom of Name detail). Collapses
-/// when ads are off, the user has Premium, or no ad loaded.
+/// AppLovin MAX adaptive banner (above the tab bar; bottom of Name detail).
+/// Takes no space until an ad has loaded, and collapses when ads are off or
+/// the user has Premium.
 class BannerAdSlot extends StatefulWidget {
   const BannerAdSlot({super.key, this.safeArea = true});
 
@@ -31,133 +29,74 @@ class BannerAdSlot extends StatefulWidget {
 }
 
 class _BannerAdSlotState extends State<BannerAdSlot> {
-  BannerAd? _ad;
+  bool _ready = false;
   bool _loaded = false;
 
-  bool _requested = false;
-
   @override
-  void didChangeDependencies() {
-    super.didChangeDependencies();
-    if (_requested || !AppConfig.bannerAdsEnabled) return;
-    if (!Get.isRegistered<AdsService>()) return;
-    _requested = true;
-    final int width = MediaQuery.sizeOf(context).width.truncate();
-    unawaited(_load(Get.find<AdsService>(), width));
+  void initState() {
+    super.initState();
+    if (!AppConfig.bannerAdsEnabled || !Get.isRegistered<AdsService>()) return;
+    unawaited(_waitForSdk(Get.find<AdsService>()));
   }
 
-  Future<void> _load(AdsService ads, int width) async {
-    if (!await ads.ready || !mounted || !ads.showAds) return;
-    final AnchoredAdaptiveBannerAdSize? s =
-        await AdSize.getLargeAnchoredAdaptiveBannerAdSize(width);
-    if (!mounted || s == null) return;
-    final BannerAd banner = _ad = BannerAd(
-      adUnitId: AdUnits.banner,
-      size: s,
-      request: const AdRequest(),
-      listener: BannerAdListener(
-        onAdLoaded: (_) {
-          final AnalyticsService? analytics = AnalyticsService.maybe;
-          if (analytics != null) unawaited(analytics.adLoaded());
-          if (mounted) setState(() => _loaded = true);
-        },
-        onAdFailedToLoad: (ad, LoadAdError error) {
-          debugPrint('Banner failed: ${error.code} ${error.message}');
-          final AnalyticsService? analytics = AnalyticsService.maybe;
-          if (analytics != null) {
-            unawaited(
-              analytics.adFailed(code: error.code, message: error.message),
-            );
-          }
-          ad.dispose();
-          if (identical(_ad, ad)) _ad = null;
-        },
-      ),
-    );
-    await banner.load();
+  Future<void> _waitForSdk(AdsService ads) async {
+    final bool ok = await ads.ready;
+    if (mounted && ok) setState(() => _ready = true);
   }
 
-  @override
-  void dispose() {
-    _ad?.dispose();
-    super.dispose();
+  void _logLoaded() {
+    final AnalyticsService? analytics = AnalyticsService.maybe;
+    if (analytics != null) unawaited(analytics.adLoaded());
+  }
+
+  void _logFailed(MaxError error) {
+    debugPrint('Banner failed: ${error.code.value} ${error.message}');
+    final AnalyticsService? analytics = AnalyticsService.maybe;
+    if (analytics != null) {
+      unawaited(
+        analytics.adFailed(code: error.code.value, message: error.message),
+      );
+    }
   }
 
   @override
   Widget build(BuildContext context) {
-    final BannerAd? ad = _ad;
-    if (!_loaded || ad == null || !_adsOn()) return const SizedBox.shrink();
-    return SafeArea(
-      top: false,
-      bottom: widget.safeArea,
-      child: SizedBox(
-        width: ad.size.width.toDouble(),
-        height: ad.size.height.toDouble(),
-        child: AdWidget(ad: ad),
+    if (!_ready || !_adsOn()) return const SizedBox.shrink();
+    // The ad view has to be laid out to load, so it is built at full size
+    // and clipped to zero height until the first ad arrives.
+    return ClipRect(
+      child: Align(
+        alignment: Alignment.topCenter,
+        heightFactor: _loaded ? 1 : 0,
+        child: SafeArea(
+          top: false,
+          bottom: widget.safeArea,
+          child: MaxAdView(
+            adUnitId: AppConfig.appLovinBannerAdUnitId,
+            adFormat: AdFormat.banner,
+            listener: AdViewAdListener(
+              onAdLoadedCallback: (_) {
+                _logLoaded();
+                if (mounted && !_loaded) setState(() => _loaded = true);
+              },
+              onAdLoadFailedCallback: (_, MaxError error) => _logFailed(error),
+              onAdClickedCallback: (_) {},
+              onAdExpandedCallback: (_) {},
+              onAdCollapsedCallback: (_) {},
+            ),
+          ),
+        ),
       ),
     );
   }
 }
 
-/// Native ad card for lists (template rendering, no platform code needed).
-class NativeAdSlot extends StatefulWidget {
+/// Slot for a native ad in long lists. Native ads are off
+/// ([AppConfig.nativeAdsEnabled] is false, so [nativeAdEvery] returns 0 and
+/// no slots are created); this renders nothing.
+class NativeAdSlot extends StatelessWidget {
   const NativeAdSlot({super.key});
 
   @override
-  State<NativeAdSlot> createState() => _NativeAdSlotState();
-}
-
-class _NativeAdSlotState extends State<NativeAdSlot> {
-  NativeAd? _ad;
-  bool _loaded = false;
-
-  @override
-  void didChangeDependencies() {
-    super.didChangeDependencies();
-    if (_ad != null || !_adsOn()) return;
-    _ad = NativeAd(
-      adUnitId: AdUnits.native,
-      request: const AdRequest(),
-      nativeTemplateStyle: NativeTemplateStyle(
-        templateType: TemplateType.small,
-        mainBackgroundColor: context.colors.surface,
-        cornerRadius: AppRadius.card,
-      ),
-      listener: NativeAdListener(
-        onAdLoaded: (_) => setState(() => _loaded = true),
-        onAdFailedToLoad: (ad, _) => ad.dispose(),
-      ),
-    )..load();
-  }
-
-  @override
-  void dispose() {
-    _ad?.dispose();
-    super.dispose();
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final NativeAd? ad = _ad;
-    if (!_loaded || ad == null || !_adsOn()) return const SizedBox.shrink();
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Text(
-          LocaleKeys.adLabel.tr,
-          style: Theme.of(
-            context,
-          ).textTheme.labelSmall!.copyWith(color: context.palette.inkMuted),
-        ),
-        const SizedBox(height: AppSpacing.xs),
-        ClipRRect(
-          borderRadius: BorderRadius.circular(AppRadius.card),
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(minHeight: 90, maxHeight: 120),
-            child: AdWidget(ad: ad),
-          ),
-        ),
-      ],
-    );
-  }
+  Widget build(BuildContext context) => const SizedBox.shrink();
 }
