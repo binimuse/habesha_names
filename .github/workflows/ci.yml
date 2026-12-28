@@ -41,6 +41,9 @@ jobs:
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
+          # The version the app is developed with (pubspec.lock: >=3.41.0).
+          # Newer Flutter moved Cupertino out of material.dart.
+          flutter-version: "3.41.x"
           cache: true
 
       - run: flutter --version
