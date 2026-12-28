@@ -1,0 +1,11 @@
+id,name_latin,name_geez,spellings,gender,languages,faiths,meaning_en,meaning_am,themes,pronunciation,audio_url,syllables,easy_abroad,origin_en,origin_am,nicknames,similar,famous,verified,popularity,modern
+enku,Enku,እንቁ,Enqu|Inku,girl,amharic,neutral,"Jewel, gem",የከበረ ድንጋይ,nature,en-KOO,,2,true,Amharic,አማርኛ,,almaz|kokeb,,false,20,false
+segen,Segen,ሰገን,Seghen,girl,tigrinya,neutral,Ostrich,ሰጎን,nature,SEH-gen,,2,true,Tigrinya,ትግርኛ,,,,false,40,false
+sahlemariam,Sahlemariam,ሣህለማርያም,Sahle Mariam|Sahle Maryam,boy,amharic,orthodox,Mercy of Mary,የማርያም ምሕረት,faith|history,sah-leh-mar-YAM,,4,false,Ge'ez,ግዕዝ,Sahle,sahleselassie|sahile|hailemariam,Emperor Menelik II (birth name Sahle Maryam),false,10,false
+gebrewold,Gebrewold,ገብረወልድ,Gebre Wold|Gebrewolde,boy,amharic|tigrinya,orthodox,Servant of the Son,የወልድ አገልጋይ,faith,geb-reh-WOLD,,3,false,Ge'ez,ግዕዝ,Gebre,habtewold|kidanewold|gebreab,,false,20,false
+gebretensae,Gebretensae,ገብረትንሣኤ,Gebre Tensae|Gebretinsae,boy,amharic|tigrinya,orthodox,Servant of the Resurrection,የትንሣኤ አገልጋይ,faith|life,geb-reh-ten-SA-e,,5,false,Ge'ez,ግዕዝ,Gebre,woldetensae|tinsae|gebre,,false,15,false
+hailemeskel,Hailemeskel,ኃይለመስቀል,Haile Meskel|Hailemesqel,boy,amharic|tigrinya,orthodox,Power of the Cross,የመስቀል ኃይል,faith|strength,hai-leh-MES-kel,,4,false,Ge'ez,ግዕዝ,Haile,hailemariam|gebremeskel|haile,,false,20,false
+hailegebriel,Hailegebriel,ኃይለገብርኤል,Haile Gebriel|Hailegabriel,boy,amharic|tigrinya,orthodox,Power of Gabriel,የገብርኤል ኃይል,faith|strength,hai-leh-geb-ri-EL,,5,false,Ge'ez,ግዕዝ,Haile,hailemichael|weldegebriel|gabriel,,false,15,false
+woldeamanuel,Woldeamanuel,ወልደአማኑኤል,Wolde Amanuel|Weldeamanuel,boy,amharic|tigrinya,orthodox,Son of Emmanuel,የአማኑኤል ልጅ,faith,wol-deh-ah-ma-NU-el,,6,false,Ge'ez,ግዕዝ,Wolde,woldemariam|amanuel|woldemichael,,false,15,false
+woldesenbet,Woldesenbet,ወልደሰንበት,Wolde Senbet|Weldesenbet,boy,amharic|tigrinya,orthodox,Son of the Sabbath,የሰንበት ልጅ,faith,wol-deh-sen-BET,,4,false,Ge'ez,ግዕዝ,Wolde,letesenbet|woldemariam,,false,15,false
+kinfemichael,Kinfemichael,ክንፈሚካኤል,Kinfe Michael|Kinfemikael,boy,amharic|tigrinya,orthodox,Wing of Michael,የሚካኤል ክንፍ,faith|strength,kin-feh-mi-ka-EL,,5,false,Ge'ez,ግዕዝ,Kinfe,kinfe|hailemichael|woldemichael,,false,15,false
