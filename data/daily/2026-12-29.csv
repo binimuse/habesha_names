@@ -1,0 +1,12 @@
+id,name_latin,name_geez,spellings,gender,languages,faiths,meaning_en,meaning_am,themes,pronunciation,audio_url,syllables,easy_abroad,origin_en,origin_am,nicknames,similar,famous,verified,popularity,modern
+yokabed,Yokabed,ዮካብድ,Jochebed|Yokebed,girl,amharic|tigrinya,orthodox|protestant|catholic,God's glory; mother of Moses,የእግዚአብሔር ክብር፤ የሙሴ እናት,faith,yo-KAH-bed,,3,true,Hebrew (biblical),ዕብራይስጥ,Yoki,,,false,15,true
+bezawork,Bezawork,ቤዛወርቅ,Bezawerk|Bezaworq,girl,amharic,neutral,Golden redemption,የወርቅ ቤዛ,faith,beh-zah-WORK,,3,false,Amharic,አማርኛ,Beza,beza|bezawit,Bezawork Asfaw,false,30,false
+birhanesh,Birhanesh,ብርሃነሽ,Berhanesh,girl,amharic,neutral,You are light,ብርሃን ነሽ,light,bir-HAH-nesh,,3,false,Amharic,አማርኛ,Birhe,birhan,,false,30,false
+zahida,Zahida,ዛሂዳ,Zahidah|Zehida,girl,amharic|oromo,muslim,"Devout, self-denying",ሃይማኖተኛ፣ ራሷን የምትገዛ,faith|virtue,ZAA-hi-da,,3,true,Arabic,ዐረብኛ,,abida|sajida,,false,20,false
+adila,Adila,ዓዲላ,Adilah|Aadila,girl,amharic|oromo,muslim,"Just, fair",ፍትሐዊ,virtue,AA-di-la,,3,true,Arabic,ዐረብኛ,,fadila,,false,20,false
+samiha,Samiha,ሰሚሐ,Semiha|Samihah,girl,amharic|oromo,muslim,"Generous, forgiving",ለጋስ፣ ይቅር ባይ,virtue,sa-MEE-ha,,3,true,Arabic,ዐረብኛ,,karima,,false,20,false
+wahida,Wahida,ዋሒዳ,Wahidah|Wehida,girl,amharic|oromo,muslim,"Unique, the only one",ብቸኛ፣ ልዩ,,WAA-hi-da,,3,true,Arabic,ዐረብኛ,,,,false,15,false
+nuha,Nuha,ኑሃ,Nuhaa,girl,amharic|oromo,muslim,"Intellect, wisdom",አእምሮ፣ ጥበብ,virtue,NOO-ha,,2,true,Arabic,ዐረብኛ,,hikma,,false,20,false
+hundessa,Hundessa,ሁንዴሳ,Hundeessaa|Hundesa,boy,oromo,neutral,"Founder, one who gives roots",መሠረት የሚጥል,strength,hun-DEH-sa,,3,false,Afaan Oromo,ኦሮምኛ,,,,false,30,false
+jeylan,Jeylan,ጀይላን,Jeilan|Jaylan|Jeilu,boy,amharic|oromo,muslim,From Jilan; honours Sheikh Abdulqadir Jeylani,ከጂላን የመጣ፤ ለሼኽ ዐብዱልቃድር ጀይላኒ መታሰቢያ,faith|history,jey-LAAN,,2,true,Arabic,ዐረብኛ,,abdulkadir,,false,35,false
+zakir,Zakir,ዛኪር,Zakkir|Zaakir,boy,amharic|oromo,muslim,One who remembers God,አላህን የሚያስታውስ,faith,ZAA-kir,,2,true,Arabic,ዐረብኛ,,,,false,20,false
