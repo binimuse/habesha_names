@@ -35,6 +35,8 @@ android {
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
         versionName = flutter.versionName
+        // Start.io App ID (same value as AppConfig.startIoAppId).
+        manifestPlaceholders["startioAppId"] = ""
     }
 
     signingConfigs {

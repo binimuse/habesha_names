@@ -25,15 +25,13 @@ abstract final class AppConfig {
   /// Public family-vote page on Firebase Hosting (see hosting/public).
   static const String voteBaseUrl = 'https://habesha-baby-names.web.app/v/';
 
-  /// Master switch for ads (AppLovin MAX). Ads also stay off until both
-  /// AppLovin values below are filled in.
+  /// Master switch for ads (Start.io). Ads also stay off until
+  /// [startIoAppId] is filled in.
   static const bool adsEnabled = true;
 
-  /// AppLovin MAX SDK key (AppLovin dashboard → Account → Keys).
-  static const String appLovinSdkKey = '';
-
-  /// AppLovin MAX Android banner ad unit id (MAX → Manage → Ad Units).
-  static const String appLovinBannerAdUnitId = '';
+  /// Start.io App ID (portal.start.io → your app). Put the same value in
+  /// android/app/build.gradle.kts (manifestPlaceholders["startioAppId"]).
+  static const String startIoAppId = '';
 
   /// Per-format switches. Banners only for now: no full-screen ads.
   static const bool bannerAdsEnabled = true;

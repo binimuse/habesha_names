@@ -1,9 +1,10 @@
 import 'dart:async';
 import 'dart:io';
+import 'dart:ui' show PlatformDispatcher;
 
-import 'package:applovin_max/applovin_max.dart';
 import 'package:flutter/foundation.dart';
 import 'package:get/get.dart';
+import 'package:startapp_sdk/startapp.dart';
 
 import '../core/constants/app_constants.dart';
 import 'purchase_service.dart';
@@ -52,27 +53,33 @@ abstract final class AdInterleave {
       every <= 0 ? i : i - (i + 1) ~/ (every + 1);
 }
 
-/// AppLovin MAX banners (tab bar and Name detail).
-/// Off for Premium users, on unsupported platforms / tests, and until the
-/// AppLovin SDK key and banner ad unit id are filled in [AppConfig].
+/// Start.io banners (tab bar and Name detail).
+/// Off for Premium users, on unsupported platforms / tests, until the
+/// Start.io App ID is filled in [AppConfig], and for phones set to a region
+/// where ad consent law (GDPR etc.) applies, since there is no consent form.
 class AdsService extends GetxService {
   AdsService(this._purchases, {bool? enabled, InterstitialPolicy? policy})
     : _enabled =
           enabled ??
           (AppConfig.adsEnabled &&
-              AppConfig.appLovinSdkKey.isNotEmpty &&
-              AppConfig.appLovinBannerAdUnitId.isNotEmpty &&
+              AppConfig.startIoAppId.isNotEmpty &&
               !kIsWeb &&
-              (Platform.isAndroid || Platform.isIOS)),
+              (Platform.isAndroid || Platform.isIOS) &&
+              !_inConsentRegion()),
       policy = policy ?? InterstitialPolicy();
 
-  /// Countries where ad consent law (GDPR etc.) applies. Without a consent
-  /// form, users there get non-personalised ads only.
+  /// EEA, UK and Switzerland.
   static const Set<String> _consentCountries = {
     'AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR',
     'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK',
     'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH',
   };
+
+  static bool _inConsentRegion() {
+    final String country =
+        (PlatformDispatcher.instance.locale.countryCode ?? '').toUpperCase();
+    return _consentCountries.contains(country);
+  }
 
   final PurchaseService _purchases;
   final bool _enabled;
@@ -81,12 +88,11 @@ class AdsService extends GetxService {
 
   bool get showAds => _enabled && !_purchases.isPremium.value;
 
-  /// Completes once the SDK is initialised: true if ads may load.
+  /// Completes once the SDK is set up: true if ads may load.
   Future<bool> get ready => _ready.future;
 
   /// Drives the "Privacy choices" row in Settings. There is no consent form
-  /// with AppLovin yet (EEA/UK/CH users get non-personalised ads instead),
-  /// so the row stays hidden.
+  /// (ads are simply off in consent regions), so the row stays hidden.
   final RxBool privacyOptionsRequired = false.obs;
 
   Future<void> showPrivacyOptions() async {}
@@ -98,16 +104,9 @@ class AdsService extends GetxService {
     }
     bool ok = false;
     try {
-      final MaxConfiguration? config = await AppLovinMAX.initialize(
-        AppConfig.appLovinSdkKey,
-      );
-      if (config != null) {
-        final String country = (config.countryCode ?? '').toUpperCase();
-        if (_consentCountries.contains(country)) {
-          AppLovinMAX.setHasUserConsent(false);
-        }
-        ok = true;
-      }
+      // Test ads in debug builds so real ads are never clicked in testing.
+      await StartAppSdk().setTestAdsEnabled(!kReleaseMode);
+      ok = true;
     } catch (error) {
       debugPrint('Ads init failed: $error');
     }

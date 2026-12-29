@@ -1,8 +1,8 @@
 import 'dart:async';
 
-import 'package:applovin_max/applovin_max.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:startapp_sdk/startapp.dart';
 
 import '../core/constants/app_constants.dart';
 import '../services/ads_service.dart';
@@ -15,7 +15,7 @@ bool _adsOn() =>
 /// all) when ads are off or the user has Premium.
 int nativeAdEvery() => AppConfig.nativeAdsEnabled && _adsOn() ? 12 : 0;
 
-/// AppLovin MAX adaptive banner (above the tab bar; bottom of Name detail).
+/// Start.io banner (above the tab bar; bottom of Name detail).
 /// Takes no space until an ad has loaded, and collapses when ads are off or
 /// the user has Premium.
 class BannerAdSlot extends StatefulWidget {
@@ -29,19 +29,32 @@ class BannerAdSlot extends StatefulWidget {
 }
 
 class _BannerAdSlotState extends State<BannerAdSlot> {
-  bool _ready = false;
-  bool _loaded = false;
+  StartAppBannerAd? _banner;
 
   @override
   void initState() {
     super.initState();
     if (!AppConfig.bannerAdsEnabled || !Get.isRegistered<AdsService>()) return;
-    unawaited(_waitForSdk(Get.find<AdsService>()));
+    unawaited(_load(Get.find<AdsService>()));
   }
 
-  Future<void> _waitForSdk(AdsService ads) async {
-    final bool ok = await ads.ready;
-    if (mounted && ok) setState(() => _ready = true);
+  Future<void> _load(AdsService ads) async {
+    if (!await ads.ready || !mounted || !ads.showAds) return;
+    try {
+      final StartAppBannerAd banner = await StartAppSdk().loadBannerAd(
+        StartAppBannerType.BANNER,
+      );
+      if (!mounted) {
+        banner.dispose();
+        return;
+      }
+      _logLoaded();
+      setState(() => _banner = banner);
+    } on StartAppException catch (error) {
+      _logFailed('${error.message}');
+    } catch (error) {
+      _logFailed('$error');
+    }
   }
 
   void _logLoaded() {
@@ -49,44 +62,22 @@ class _BannerAdSlotState extends State<BannerAdSlot> {
     if (analytics != null) unawaited(analytics.adLoaded());
   }
 
-  void _logFailed(MaxError error) {
-    debugPrint('Banner failed: ${error.code.value} ${error.message}');
+  void _logFailed(String message) {
+    debugPrint('Banner failed: $message');
     final AnalyticsService? analytics = AnalyticsService.maybe;
     if (analytics != null) {
-      unawaited(
-        analytics.adFailed(code: error.code.value, message: error.message),
-      );
+      unawaited(analytics.adFailed(code: -1, message: message));
     }
   }
 
   @override
   Widget build(BuildContext context) {
-    if (!_ready || !_adsOn()) return const SizedBox.shrink();
-    // The ad view has to be laid out to load, so it is built at full size
-    // and clipped to zero height until the first ad arrives.
-    return ClipRect(
-      child: Align(
-        alignment: Alignment.topCenter,
-        heightFactor: _loaded ? 1 : 0,
-        child: SafeArea(
-          top: false,
-          bottom: widget.safeArea,
-          child: MaxAdView(
-            adUnitId: AppConfig.appLovinBannerAdUnitId,
-            adFormat: AdFormat.banner,
-            listener: AdViewAdListener(
-              onAdLoadedCallback: (_) {
-                _logLoaded();
-                if (mounted && !_loaded) setState(() => _loaded = true);
-              },
-              onAdLoadFailedCallback: (_, MaxError error) => _logFailed(error),
-              onAdClickedCallback: (_) {},
-              onAdExpandedCallback: (_) {},
-              onAdCollapsedCallback: (_) {},
-            ),
-          ),
-        ),
-      ),
+    final StartAppBannerAd? banner = _banner;
+    if (banner == null || !_adsOn()) return const SizedBox.shrink();
+    return SafeArea(
+      top: false,
+      bottom: widget.safeArea,
+      child: Center(child: StartAppBanner(banner)),
     );
   }
 }
