@@ -25,8 +25,13 @@ abstract final class AppConfig {
   /// Public family-vote page on Firebase Hosting (see hosting/public).
   static const String voteBaseUrl = 'https://habesha-baby-names.web.app/v/';
 
-  /// Master switch for AdMob (SDK init, consent, every ad format).
+  /// Master switch for ads (Start.io). Ads also stay off until
+  /// [startIoAppId] is filled in.
   static const bool adsEnabled = true;
+
+  /// Start.io App ID (portal.start.io → your app). Put the same value in
+  /// android/app/build.gradle.kts (manifestPlaceholders["startioAppId"]).
+  static const String startIoAppId = '';
 
   /// Per-format switches. Banners only for now: no full-screen ads.
   static const bool bannerAdsEnabled = true;
